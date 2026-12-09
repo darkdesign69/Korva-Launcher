@@ -1,0 +1,24 @@
+plugins {
+    id 'com.android.library'
+    id 'com.autonomousapps.dependency-analysis'
+}
+
+android {
+    namespace = 'com.kovra.launcher.hidden'
+    compileSdk = 37
+    enableKotlin = false
+
+    defaultConfig {
+        minSdk = 29
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_11
+        targetCompatibility = JavaVersion.VERSION_11
+    }
+}
+
+dependencies {
+    compileOnly 'dev.rikka.tools.refine:annotation:4.4.0'
+    annotationProcessor 'dev.rikka.tools.refine:annotation-processor:4.4.0'
+}

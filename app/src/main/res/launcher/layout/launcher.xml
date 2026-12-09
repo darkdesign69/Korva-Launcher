@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (C) 2025 Răzvan Albu
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU General Public License as published by
+  ~ the Free Software Foundation, either version 3 of the License, or
+  ~ (at your option) any later version.
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU General Public License
+  ~ along with this program. If not, see <http://www.gnu.org/licenses/>
+  -->
+
+<com.kovra.launcher.ui.common.lock.ClosingAnimationView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:forceDarkAllowed="false"
+    android:transitionGroup="true">
+
+    <View
+        android:id="@+id/status_bar_contrast"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="@drawable/contrast_gradient"
+        android:rotation="180"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.kovra.launcher.sheet.SheetsFocusController
+        android:id="@+id/controller"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <com.kovra.launcher.ui.common.lock.LockDetector
+            android:id="@+id/container"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            app:grid_layout_template="@raw/grid_template_homescreen"
+            app:grid_no_space_warning="@string/home_no_space_warning"
+            app:grid_preference_key="homescreen">
+
+        </com.kovra.launcher.ui.common.lock.LockDetector>
+
+    </com.kovra.launcher.sheet.SheetsFocusController>
+
+    <View
+        android:id="@+id/navigation_bar_contrast"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="@drawable/contrast_gradient"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+</com.kovra.launcher.ui.common.lock.ClosingAnimationView>

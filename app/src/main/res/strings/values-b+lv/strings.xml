@@ -1,0 +1,206 @@
+<resources>
+    <string name="unavailable">Nav pieejams</string>
+    <string name="default_text">Noklusējuma</string>
+    <string name="about">Info</string>
+    <string name="remove">Noņemt</string>
+    <string name="licenses">Licences</string>
+    <string name="restart">Restartēt</string>
+    <string name="drawer">Lietotņu atvilktne</string>
+    <string name="search">Meklēt</string>
+    <string name="miscellaneous">Dažādi</string>
+    <string name="apps">Lietotnes</string>
+    <string name="personal">Personīgi</string>
+    <string name="managed">Pārvaldīts</string>
+    <string name="something_went_wrong">Kaut kas nogāja griezi!</string>
+    <string name="refresh">Atsvaidzināt</string>
+
+    <string name="home_no_space_warning">Sākuma ekrānā nav brīvas vietas, lai pievienotu šo vienumu!</string>
+
+    <string name="settings">Sākuma ekrāna iestatījumi</string>
+    <string name="wallpaper">Fona attēls un stils</string>
+    <string name="rearrange">Pārkārtot</string>
+
+    <string name="preferences">Preferences</string>
+    <string name="notification_dots">Paziņojumu punkti</string>
+    <string name="vibrations">Vibrācijas</string>
+    <string name="theme">Motīvs</string>
+    <string name="pages">Lapu pārvaldnieks</string>
+    <string name="home">Sākuma ekrāns</string>
+    <string name="search_engine">Meklētājprogramma</string>
+    <string name="search_results">Meklēšanas rezultāti</string>
+    <string name="kagi_integration">Nodrošina Kagi</string>
+    <string name="hide_applications">Slēpt lietotnes</string>
+    <string name="hide_applications_hint">Noklikšķiniet, lai paslēptu vai rādītu</string>
+    <string name="low_spec">Zemu specifikāciju režīms</string>
+    <string name="low_spec_description">Iespējots pēc noklusējuma, kad ir ieslēgta akumulatora taupīšana.</string>
+    <string name="icons">Ikonas</string>
+    <string name="system_launcher">Pārpiešķirt sistēmas palaidēju</string>
+    <string name="app_info">Lietotnes informācija</string>
+
+    <string name="media_player">Media atskaņotājs</string>
+    <string name="pinned_category">Piespraustā kategorija</string>
+    <string name="lock_gesture">Dubultskāriens, lai bloķētu</string>
+    <string name="legacy_lock_animation">Klasiskā bloķēšanas animācija</string>
+    <string name="imperial_units">Imperiālās mērvienības</string>
+    <string name="weather_forecast">Laika ziņas</string>
+    <string name="weather_location">Atrašanās vieta</string>
+    <string name="location_ip_based">IP ģeolokācija (aptuvena)</string>
+    <string name="precise_location">Pašreizējā atrašanās vieta (precīza)</string>
+    <string name="search_shortcut">Meklēšanas īsceļš</string>
+    <string name="clock">Pulkstenis</string>
+    <string name="background">Fons</string>
+    <string name="weather">Laikapstākļi</string>
+    <string name="lock">bloķēt</string>
+
+    <string name="default_position">Noklusējuma pozīcija</string>
+    <string name="left">Pa kreisi</string>
+    <string name="top">Augšā</string>
+    <string name="right">Pa labi</string>
+    <string name="bottom">Apakšā</string>
+    <string name="add">Pievienot</string>
+
+    <string name="return_button">Atgriezties</string>
+    <string name="proceed_button">Turpināt</string>
+
+    <string name="read_notifications">Lasīt paziņojumus</string>
+    <string name="notifications_access">Kovra nepieciešama piekļuve paziņojumiem, lai šī funkcija darbotos.</string>
+
+    <string name="location_reasoning">Atļaujiet piekļuvi atrašanās vietai sistēmas iestatījumos.</string>
+
+    <string name="use_accessibility">Izmantot pieejamību</string>
+    <string name="accessibility_notice">Kovra nepieciešama piekļuve pieejamības pakalpojumiem, lai šī funkcija darbotos.</string>
+
+    <string name="dynamic">Dinamisks</string>
+    <string name="monochrome">Melnbalts</string>
+    <string name="red">Sarkans</string>
+    <string name="orange">Oranžs</string>
+    <string name="yellow">Dzeltens</string>
+    <string name="lime">Laima</string>
+    <string name="green">Zaļš</string>
+    <string name="turquoise">Tirkīza</string>
+    <string name="cyan">Ciāna</string>
+    <string name="blue">Zils</string>
+    <string name="purple">Violets</string>
+    <string name="pink">Rozā</string>
+    <string name="dark">Tumšs</string>
+    <string name="force_dark">Piespiest tumšo režīmu</string>
+
+    <string name="corner_radius">Stūru rādiuss</string>
+    <string name="regular">Parasts</string>
+    <string name="squircle">Squircle</string>
+    <string name="components">komponenti</string>
+    <string name="calculating">Aprēķina…</string>
+
+    <string name="hidden_apps">Slēptās lietotnes</string>
+
+    <string name="license">Licence</string>
+    <string name="main_dependencies">Galvenās atkarības</string>
+    <string name="all_dependencies">Visas atkarības</string>
+
+    <string name="nothing_here_yet">Šeit vēl nekā nav!</string>
+    <string name="create_a_widget">Pievienot logrīku</string>
+    <string name="configure_widget">Konfigurēt logrīku</string>
+    <string name="widgets">Logrīki</string>
+    <string name="widget_one">logrīks</string>
+    <string name="widget_many">logrīki</string>
+
+    <string name="unknown_artist">Nezināms izpildītājs</string>
+
+    <string name="categories">Kategorijas</string>
+    <string name="unsorted">Nešķiroti</string>
+    <string name="games">Spēles</string>
+    <string name="audio">Mūzika</string>
+    <string name="video">Izklaide</string>
+    <string name="images">Foto</string>
+    <string name="social">Sociālie tīkli</string>
+    <string name="news">Ziņas</string>
+    <string name="maps">Navigācija</string>
+    <string name="productivity">Produktivitāte</string>
+    <string name="accessibility">Pieejamība</string>
+    <string name="finance">Finanses</string>
+    <string name="health">Veselība</string>
+    <string name="personalization">Personalizācija</string>
+    <string name="sports">Sports</string>
+
+    <string name="uninstall">Atinstalēt</string>
+    <string name="hide">Paslēpt</string>
+    <string name="customize">Pielāgot</string>
+    <string name="category">Kategorija</string>
+    <string name="category_name">Kategorijas nosaukums</string>
+    <string name="available_icons">Pieejamās ikonas</string>
+    <string name="application_label">Nosaukums</string>
+    <string name="category_name_warning">Šī kategorija jau eksistē.</string>
+    <string name="application_label_warning">Nosaukumam jābūt vismaz vienu rakstzīmi garam.</string>
+    <string name="category_warning">Tiks izveidota jauna kategorija ar norādīto nosaukumu.</string>
+
+    <string name="briefing">Jūsu apskats</string>
+    <string name="briefing_configurator">Apskats</string>
+    <string name="import_feed">Importēt plūsmu</string>
+    <string name="link_feed">Importēt</string>
+    <string name="unknown_feed">Nezināma plūsma</string>
+    <string name="invalid_url">Nederīgs URL</string>
+    <string name="invalid_rss">Nav plūsma</string>
+    <string name="rename_feed">Pārdēvēt</string>
+    <string name="feed_name">Plūsmas nosaukums</string>
+    <string name="feed_warning">Nosaukumam jābūt vismaz vienu rakstzīmi garam.</string>
+    <string name="link">Plūsmas saite</string>
+    <string name="fetching_feed">Iegūst</string>
+    <string name="no_connection">Nav interneta savienojuma</string>
+    <string name="already_subscribed">Jūs jau esat abonējis šo plūsmu!</string>
+
+    <string name="search_on">Meklēt platformā</string>
+    <string name="searching">Meklē…</string>
+    <string name="search_hidden_apps">Meklēt slēptās lietotnes</string>
+    <string name="unauthorized">Kagi serveri ziņoja par neautorizētu piekļuvi. Vai API atslēga ir derīga?</string>
+    <string name="to_search">lai meklētu ar Kagi</string>
+    <string name="kagi_dependency">Kovra meklēšanas rezultāti ir atkarīgi no Kagi sniegtajiem datiem.</string>
+    <string name="kagi_api_key">Kagi API atslēga</string>
+    <string name="api_key">API atslēga</string>
+
+    <string name="done">Gatavs</string>
+
+    <string name="clear_sky">Skaidrs</string>
+    <string name="cloudy">Mākoņains</string>
+    <string name="fair">Gaišs</string>
+    <string name="fog">Migla</string>
+    <string name="heavy_rain">Spēcīgs lietus</string>
+    <string name="heavy_rain_and_thunder">Spēcīgs lietus un pērkons</string>
+    <string name="heavy_rain_showers">Spēcīgas lietus gāzes</string>
+    <string name="heavy_rain_showers_and_thunder">Spēcīgas lietus gāzes un pērkons</string>
+    <string name="heavy_sleet">Spēcīgs slapjš sniegs</string>
+    <string name="heavy_sleet_and_thunder">Spēcīgs slapjš sniegs un pērkons</string>
+    <string name="heavy_sleet_showers">Spēcīgas slapja sniega brāzmas</string>
+    <string name="heavy_sleet_showers_and_thunder">Spēcīgas slapja sniega brāzmas un pērkons</string>
+    <string name="heavy_snow">Spēcīgs sniegs</string>
+    <string name="heavy_snow_and_thunder">Spēcīgs sniegs un pērkons</string>
+    <string name="heavy_snow_showers">Spēcīgas sniega brāzmas</string>
+    <string name="heavy_snow_showers_and_thunder">Spēcīgas sniega brāzmas un pērkons</string>
+    <string name="light_rain">Viegls lietus</string>
+    <string name="light_rain_and_thunder">Viegls lietus un pērkons</string>
+    <string name="light_rain_showers">Vieglas lietus gāzes</string>
+    <string name="light_rain_showers_and_thunder">Vieglas lietus gāzes un pērkons</string>
+    <string name="light_sleet">Viegls slapjš sniegs</string>
+    <string name="light_sleet_and_thunder">Viegls slapjš sniegs un pērkons</string>
+    <string name="light_sleet_showers">Vieglas slapja sniega brāzmas</string>
+    <string name="light_snow">Viegls sniegs</string>
+    <string name="light_snow_and_thunder">Viegls sniegs un pērkons</string>
+    <string name="light_snow_showers">Vieglas sniega brāzmas</string>
+    <string name="light_sleet_showers_and_thunder">Vieglas slapja sniega brāzmas un pērkons</string>
+    <string name="light_snow_showers_and_thunder">Vieglas sniega brāzmas un pērkons</string>
+    <string name="partly_cloudy">Daļēji mākoņains</string>
+    <string name="rain">Lietus</string>
+    <string name="rain_and_thunder">Lietus un pērkons</string>
+    <string name="rain_showers">Lietus gāzes</string>
+    <string name="rain_showers_and_thunder">Lietus gāzes un pērkons</string>
+    <string name="sleet">Slapjš sniegs</string>
+    <string name="sleet_and_thunder">Slapjš sniegs un pērkons</string>
+    <string name="sleet_showers">Slapja sniega brāzmas</string>
+    <string name="sleet_showers_and_thunder">Slapja sniega brāzmas un pērkons</string>
+    <string name="snow">Sniegs</string>
+    <string name="snow_and_thunder">Sniegs un pērkons</string>
+    <string name="snow_showers">Sniega brāzmas</string>
+    <string name="snow_showers_and_thunder">Sniega brāzmas un pērkons</string>
+    <string name="weather_source">Avots: met.no</string>
+
+    <string name="accessibility_service_description">Pakalpojuma vienīgais mērķis ir iespējot ekrāna bloķēšanas žestu sākuma ekrānā. Tas neievāc un neizpauž datus trešajām personām.</string>
+</resources>

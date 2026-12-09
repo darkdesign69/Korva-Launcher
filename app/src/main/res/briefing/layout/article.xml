@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (C) 2025 Răzvan Albu
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU General Public License as published by
+  ~ the Free Software Foundation, either version 3 of the License, or
+  ~ (at your option) any later version.
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU General Public License
+  ~ along with this program. If not, see <http://www.gnu.org/licenses/>
+  -->
+
+<carbon.widget.LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/section_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="10dp"
+    android:layout_marginTop="10dp"
+    android:layout_marginRight="10dp"
+    android:layout_marginBottom="10dp"
+    android:background="@drawable/background_medium_corners"
+    android:clipChildren="false"
+    android:forceDarkAllowed="false"
+    android:orientation="vertical"
+    app:carbon_cornerRadius="20dp"
+    app:carbon_maxWidth="600dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/representative"
+        android:layout_width="wrap_content"
+        android:layout_height="150dp"
+        android:clipChildren="false"
+        android:visibility="gone">
+
+        <com.kovra.launcher.ui.common.FadingEdgeLayout
+            android:layout_width="600dp"
+            android:layout_height="250dp"
+            app:edge="bottom"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:size_bottom="250dp">
+
+            <ImageView
+                android:id="@+id/display"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginBottom="2px"
+                android:alpha="0"
+                android:scaleType="centerCrop"
+                tools:ignore="PxUsage" />
+
+            <carbon.widget.TextView
+                android:id="@+id/category"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="10dp"
+                android:background="?attr/colorSecondary"
+                android:ellipsize="end"
+                android:fontFamily="@font/dm_sans_regular"
+                android:lines="1"
+                android:paddingStart="10sp"
+                android:paddingTop="6sp"
+                android:paddingEnd="10sp"
+                android:paddingBottom="5sp"
+                android:textColor="?attr/colorOnSecondary"
+                android:textSize="16sp"
+                app:carbon_cornerRadius="50dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintWidth_max="200dp" />
+
+        </com.kovra.launcher.ui.common.FadingEdgeLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <LinearLayout
+        android:id="@+id/container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="20dp"
+            android:fontFamily="@font/dm_sans_medium"
+            android:gravity="left"
+            android:letterSpacing="-0.02"
+            android:lineHeight="20sp"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="20sp" />
+
+        <com.kovra.launcher.ui.common.text.ClickableSpanTextView
+            android:id="@+id/description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginBottom="20dp"
+            android:clickable="false"
+            android:ellipsize="end"
+            android:focusable="false"
+            android:fontFamily="@font/dm_sans_regular"
+            android:gravity="start|top"
+            android:letterSpacing="-0.01"
+            android:maxLines="20"
+            android:linksClickable="true"
+            android:textColor="?attr/colorOnSurface"
+            android:textColorLink="?attr/colorPrimary"
+            android:textSize="16sp"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/author"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginBottom="20dp"
+            android:alpha="0.7"
+            android:fontFamily="@font/dm_sans_regular"
+            android:gravity="left"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="16sp"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/timestamp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginBottom="20dp"
+            android:alpha="0.5"
+            android:fontFamily="@font/dm_sans_regular"
+            android:gravity="left"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="14sp"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+</carbon.widget.LinearLayout>

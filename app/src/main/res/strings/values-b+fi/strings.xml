@@ -1,0 +1,205 @@
+<resources>
+    <string name="unavailable">Ei saatavilla</string>
+    <string name="default_text">Oletus</string>
+    <string name="about">Tietoja</string>
+    <string name="remove">Poista</string>
+    <string name="licenses">Lisenssit</string>
+    <string name="restart">Käynnistä uudelleen</string>
+    <string name="drawer">Sovellusvalikko</string>
+    <string name="search">Haku</string>
+    <string name="miscellaneous">Sekalaista</string>
+    <string name="apps">Sovellukset</string>
+    <string name="personal">Henkilökohtainen</string>
+    <string name="managed">Hallittu</string>
+    <string name="something_went_wrong">Jokin meni pieleen!</string>
+    <string name="refresh">Päivitä</string>
+
+    <string name="home_no_space_warning">Aloitusnäytöllä ei ole tilaa tälle kohteelle!</string>
+
+    <string name="settings">Aloitusnäytön asetukset</string>
+    <string name="wallpaper">Taustakuva &amp; Tyyli</string>
+    <string name="rearrange">Järjestä uudelleen</string>
+
+    <string name="preferences">Asetukset</string>
+    <string name="notification_dots">Ilmoituspisteet</string>
+    <string name="vibrations">Värinät</string>
+    <string name="theme">Teema</string>
+    <string name="pages">Sivujen hallinta</string>
+    <string name="home">Aloitusnäyttö</string>
+    <string name="search_engine">Hakukone</string>
+    <string name="search_results">Hakutulokset</string>
+    <string name="kagi_integration">Powered by Kagi</string>
+    <string name="hide_applications">Piilota sovellukset</string>
+    <string name="hide_applications_hint">Piilota tai näytä napsauttamalla</string>
+    <string name="low_spec">Kevyt tila</string>
+    <string name="low_spec_description">Käytössä oletuksena virransäästötilan ollessa päällä.</string>
+    <string name="icons">Kuvakkeet</string>
+    <string name="system_launcher">Määritä järjestelmän käynnistin uudelleen</string>
+    <string name="app_info">Sovellustiedot</string>
+
+    <string name="media_player">Mediasoitin</string>
+    <string name="pinned_category">Kiinnitetty luokka</string>
+    <string name="lock_gesture">Kaksoisnapautus lukitaksesi</string>
+    <string name="legacy_lock_animation">Vanha lukitusanimaatio</string>
+    <string name="imperial_units">Brittiläiset yksiköt</string>
+    <string name="weather_forecast">Sääennuste</string>
+    <string name="weather_location">Sijainti</string>
+    <string name="location_ip_based">IP-geosijainti (arvioitu)</string>
+    <string name="precise_location">Nykyinen sijainti (tarkka)</string>
+    <string name="search_shortcut">Haun pikakuvake</string>
+    <string name="clock">Kello</string>
+    <string name="background">Tausta</string>
+    <string name="weather">Sää</string>
+    <string name="lock">lukitus</string>
+
+    <string name="default_position">Oletusasento</string>
+    <string name="left">Vasen</string>
+    <string name="top">Ylhäällä</string>
+    <string name="right">Oikea</string>
+    <string name="bottom">Alhaalla</string>
+    <string name="add">Lisää</string>
+
+    <string name="return_button">Palaa</string>
+    <string name="proceed_button">Jatka</string>
+
+    <string name="read_notifications">Lue ilmoitukset</string>
+    <string name="notifications_access">Kovra tarvitsee pääsyn ilmoituksiin, jotta tämä ominaisuus toimii.</string>
+
+    <string name="location_reasoning">Salli sijainnin käyttö järjestelmäasetuksista.</string>
+
+    <string name="use_accessibility">Käytä helppokäyttöisyyttä</string>
+    <string name="accessibility_notice">Kovra tarvitsee pääsyn helppokäyttöisyyspalveluihin, jotta tämä ominaisuus toimii.</string>
+
+    <string name="dynamic">Dynaaminen</string>
+    <string name="monochrome">Mustavalkoinen</string>
+    <string name="red">Punainen</string>
+    <string name="orange">Oranssi</string>
+    <string name="yellow">Keltainen</string>
+    <string name="lime">Lime</string>
+    <string name="green">Vihreä</string>
+    <string name="turquoise">Turkoosi</string>
+    <string name="cyan">Syaani</string>
+    <string name="blue">Sininen</string>
+    <string name="purple">Violetti</string>
+    <string name="pink">Pinkki</string>
+    <string name="dark">Tumma</string>
+    <string name="force_dark">Pakota tumma tila</string>
+
+    <string name="corner_radius">Kulman säde</string>
+    <string name="regular">Normaali</string>
+    <string name="squircle">Squircle</string>
+    <string name="components">komponentit</string>
+    <string name="calculating">Lasketaan…</string>
+
+    <string name="hidden_apps">Piilotetut sovellukset</string>
+
+    <string name="license">Lisenssi</string>
+    <string name="main_dependencies">Pääriippuvuudet</string>
+    <string name="all_dependencies">Kaikki riippuvuudet</string>
+
+    <string name="nothing_here_yet">Ei mitään täällä vielä!</string>
+    <string name="create_a_widget">Lisää widget</string>
+    <string name="configure_widget">Määritä widget</string>
+    <string name="widgets">Widgetit</string>
+    <string name="widget_one">widget</string>
+    <string name="widget_many">widgetit</string>
+
+    <string name="unknown_artist">Tuntematon esittäjä</string>
+
+    <string name="categories">Kategoriat</string>
+    <string name="unsorted">Lajittelematon</string> <string name="games">Pelit</string>
+    <string name="audio">Musiikki</string>
+    <string name="video">Viihde</string>
+    <string name="images">Valokuvaus</string>
+    <string name="social">Sosiaalinen</string>
+    <string name="news">Uutiset</string>
+    <string name="maps">Navigointi</string>
+    <string name="productivity">Tuottavuus</string>
+    <string name="accessibility">Helppokäyttöisyys</string>
+    <string name="finance">Rahoitus</string>
+    <string name="health">Terveys</string>
+    <string name="personalization">Personointi</string>
+    <string name="sports">Urheilu</string>
+
+    <string name="uninstall">Poista asennus</string>
+    <string name="hide">Piilota</string>
+    <string name="customize">Muokkaa</string>
+    <string name="category">Luokka</string>
+    <string name="category_name">Luokan nimi</string>
+    <string name="available_icons">Saatavilla olevat kuvakkeet</string>
+    <string name="application_label">Nimi</string>
+    <string name="category_name_warning">Tämä luokka on jo olemassa.</string>
+    <string name="application_label_warning">Nimen on oltava vähintään yhden merkin pituinen.</string>
+    <string name="category_warning">Tämä luo uuden luokan annetulla nimellä.</string>
+
+    <string name="briefing">Yhteenveto</string>
+    <string name="briefing_configurator">Yhteenveto</string>
+    <string name="import_feed">Tuo syöte</string>
+    <string name="link_feed">Tuo</string>
+    <string name="unknown_feed">Tuntematon syöte</string>
+    <string name="invalid_url">Virheellinen URL-osoite</string>
+    <string name="invalid_rss">Ei syöte</string>
+    <string name="rename_feed">Nimeä uudelleen</string>
+    <string name="feed_name">Syötteen nimi</string>
+    <string name="feed_warning">Nimen on oltava vähintään yhden merkin pituinen.</string>
+    <string name="link">Syötteen linkki</string>
+    <string name="fetching_feed">Haetaan</string>
+    <string name="no_connection">Ei internetyhteyttä</string>
+    <string name="already_subscribed">Olet jo tilannut tämän syötteen!</string>
+
+    <string name="search_on">Hae palvelusta</string>
+    <string name="searching">Haetaan…</string>
+    <string name="search_hidden_apps">Hae piilotetuista sovelluksista</string>
+    <string name="unauthorized">Kagi-palvelimet ilmoittivat luvattomasta käytöstä. Onko API-avaimesi voimassa?</string>
+    <string name="to_search">hakeaksesi Kagilla</string>
+    <string name="kagi_dependency">Kovra tukeutuu Kagin toimittamiin tietoihin hakutulosten tarjoamiseksi.</string>
+    <string name="kagi_api_key">Kagi API-avain</string>
+    <string name="api_key">API-avain</string>
+
+    <string name="done">Valmis</string>
+
+    <string name="clear_sky">Selkeää</string>
+    <string name="cloudy">Pilvistä</string>
+    <string name="fair">Poutaa</string>
+    <string name="fog">Sumua</string>
+    <string name="heavy_rain">Rankkasadetta</string>
+    <string name="heavy_rain_and_thunder">Rankkasadetta ja ukkosta</string>
+    <string name="heavy_rain_showers">Voimakkaita sadekuuroja</string>
+    <string name="heavy_rain_showers_and_thunder">Voimakkaita ukkoskuuroja</string>
+    <string name="heavy_sleet">Voimakasta räntäsadetta</string>
+    <string name="heavy_sleet_and_thunder">Voimakasta räntäsadetta ja ukkosta</string>
+    <string name="heavy_sleet_showers">Voimakkaita räntäkuuroja</string>
+    <string name="heavy_sleet_showers_and_thunder">Voimakkaita räntä- ja ukkoskuuroja</string>
+    <string name="heavy_snow">Runsasta lumisadetta</string>
+    <string name="heavy_snow_and_thunder">Runsasta lumisadetta ja ukkosta</string>
+    <string name="heavy_snow_showers">Voimakkaita lumikuuroja</string>
+    <string name="heavy_snow_showers_and_thunder">Voimakkaita lumi- ja ukkoskuuroja</string>
+    <string name="light_rain">Heikkoa sadetta</string>
+    <string name="light_rain_and_thunder">Heikkoa sadetta ja ukkosta</string>
+    <string name="light_rain_showers">Heikkoja sadekuuroja</string>
+    <string name="light_rain_showers_and_thunder">Heikkoja ukkoskuuroja</string>
+    <string name="light_sleet">Heikkoa räntäsadetta</string>
+    <string name="light_sleet_and_thunder">Heikkoa räntäsadetta ja ukkosta</string>
+    <string name="light_sleet_showers">Heikkoja räntäkuuroja</string>
+    <string name="light_snow">Heikkoa lumisadetta</string>
+    <string name="light_snow_and_thunder">Heikkoa lumisadetta ja ukkosta</string>
+    <string name="light_snow_showers">Heikkoja lumikuuroja</string>
+    <string name="light_sleet_showers_and_thunder">Heikkoja räntä- ja ukkoskuuroja</string>
+    <string name="light_snow_showers_and_thunder">Heikkoja lumi- ja ukkoskuuroja</string>
+    <string name="partly_cloudy">Puolipilvistä</string>
+    <string name="rain">Sadetta</string>
+    <string name="rain_and_thunder">Sadetta ja ukkosta</string>
+    <string name="rain_showers">Sadekuuroja</string>
+    <string name="rain_showers_and_thunder">Ukkoskuuroja</string>
+    <string name="sleet">Räntäsadetta</string>
+    <string name="sleet_and_thunder">Räntäsadetta ja ukkosta</string>
+    <string name="sleet_showers">Räntäkuuroja</string>
+    <string name="sleet_showers_and_thunder">Räntä- ja ukkoskuuroja</string>
+    <string name="snow">Lumisadetta</string>
+    <string name="snow_and_thunder">Lumisadetta ja ukkosta</string>
+    <string name="snow_showers">Lumikuuroja</string>
+    <string name="snow_showers_and_thunder">Lumi- ja ukkoskuuroja</string>
+    <string name="weather_source">Lähde: met.no</string>
+
+    <string name="accessibility_service_description">Palvelun ainoa tarkoitus on mahdollistaa näytön lukitusele aloitusnäytöllä. Se ei kerää tai jaa tietoja kolmansille osapuolille.</string>
+</resources>

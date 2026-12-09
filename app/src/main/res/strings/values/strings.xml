@@ -1,0 +1,254 @@
+<!--
+  ~ Copyright (C) 2025 Răzvan Albu
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU General Public License as published by
+  ~ the Free Software Foundation, either version 3 of the License, or
+  ~ (at your option) any later version.
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU General Public License
+  ~ along with this program. If not, see <http://www.gnu.org/licenses/>
+  -->
+
+<resources>
+    <!-- Non translatable -->
+    <string name="app_name" translatable="false">Kovra</string>
+    <string name="affinity" translatable="false">com.kovra</string>
+
+    <!-- General -->
+    <string name="unavailable">Unavailable</string>
+    <string name="default_text">Default</string>
+    <string name="about">Info</string>
+    <string name="remove">Remove</string>
+    <string name="licenses">Licenses</string>
+    <string name="restart">Restart</string>
+    <string name="drawer">Drawer</string>
+    <string name="search">Search</string>
+    <string name="miscellaneous">Miscellaneous</string>
+    <string name="apps">Applications</string>
+    <string name="personal">Personal</string>
+    <string name="managed">Managed</string>
+    <string name="something_went_wrong">Something went wrong!</string>
+    <string name="refresh">Refresh</string>
+
+    <!-- Home -->
+    <string name="home_no_space_warning">No space available on homescreen to add this item!</string>
+
+    <!-- Home pop-up -->
+    <string name="settings">Home Settings</string>
+    <string name="wallpaper">Wallpaper &amp; Style</string>
+    <string name="rearrange">Rearrange</string>
+
+    <!-- Settings -->
+    <string name="preferences">Preferences</string>
+    <string name="notification_dots">Notification dots</string>
+    <string name="vibrations">Vibrations</string>
+    <string name="theme">Theme</string>
+    <string name="pages">Page manager</string>
+    <string name="home">Start screen</string>
+    <string name="search_engine">Search engine</string>
+    <string name="search_results">Search results</string>
+    <string name="kagi_integration">Powered by Kagi</string>
+    <string name="hide_applications">Hide applications</string>
+    <string name="hide_applications_hint">Click to hide or show</string>
+    <string name="low_spec">Low spec mode</string>
+    <string name="low_spec_description">Enabled by default when battery saver is on.</string>
+    <string name="icons">Icons</string>
+    <string name="system_launcher">Reassign system launcher</string>
+    <string name="app_info">App info</string>
+
+    <!-- Home pop-up -->
+    <string name="media_player">Media player</string>
+    <string name="pinned_category">Pinned category</string>
+    <string name="lock_gesture">Double tap to lock</string>
+    <string name="legacy_lock_animation">Legacy lock animation</string>
+    <string name="imperial_units">Imperial units</string>
+    <string name="weather_forecast">Weather forecast</string>
+    <string name="weather_location">Location</string>
+    <string name="location_ip_based">IP Geolocation (Approximated)</string>
+    <string name="precise_location">Current Location (Exact)</string>
+    <string name="search_shortcut">Search shortcut</string>
+    <string name="clock">Clock</string>
+    <string name="background">Background</string>
+    <string name="weather">Weather</string>
+    <string name="lock">lock</string>
+
+    <!-- Page Manager -->
+    <string name="default_position">Default position</string>
+    <string name="left">Left</string>
+    <string name="top">Top</string>
+    <string name="right">Right</string>
+    <string name="bottom">Bottom</string>
+    <string name="add">Add</string>
+
+    <!-- Settings pop-up -->
+    <string name="return_button">Return</string>
+    <string name="proceed_button">Proceed</string>
+
+    <!-- Notifications pop-up -->
+    <string name="read_notifications">Read notifications</string>
+    <string name="notifications_access">Kovra needs access to notifications for this feature to work.</string>
+
+    <!-- Location pop-up -->
+    <string name="location_reasoning">Allow location access from system settings.</string>
+
+    <!-- Accessibility pop-up -->
+    <string name="use_accessibility">Use accessibility</string>
+    <string name="accessibility_notice">Kovra needs access to accessibility services for this feature to work.</string>
+
+    <!-- Theme pop-up -->
+    <string name="dynamic">Dynamic</string>
+    <string name="monochrome">Monochrome</string>
+    <string name="red">Red</string>
+    <string name="orange">Orange</string>
+    <string name="yellow">Yellow</string>
+    <string name="lime">Lime</string>
+    <string name="green">Green</string>
+    <string name="turquoise">Turquoise</string>
+    <string name="cyan">Cyan</string>
+    <string name="blue">Blue</string>
+    <string name="purple">Purple</string>
+    <string name="pink">Pink</string>
+    <string name="dark">Dark</string>
+    <string name="force_dark">Enforce dark mode</string>
+
+    <!-- Icons pop-up -->
+    <string name="corner_radius">Corner radius</string>
+    <string name="regular">Regular</string>
+    <string name="squircle">Squircle</string>
+    <string name="components">components</string>
+    <string name="calculating">Calculating…</string>
+
+    <!-- Hidden apps pop-up -->
+    <string name="hidden_apps">Hidden apps</string>
+
+    <!-- License pop-up -->
+    <string name="license">License</string>
+    <string name="main_dependencies">Main dependencies</string>
+    <string name="all_dependencies">All dependencies</string>
+
+    <!-- Widgets -->
+    <string name="nothing_here_yet">Nothing here yet!</string>
+    <string name="create_a_widget">Add a widget</string>
+    <string name="configure_widget">Configure widget</string>
+    <string name="widgets">Widgets</string>
+    <string name="widget_one">widget</string>
+    <string name="widget_many">widgets</string>
+    <string name="move_up">Move up</string>
+    <string name="move_down">Move down</string>
+    <string name="move_left">Move left</string>
+    <string name="move_right">Move right</string>
+
+    <!-- Media -->
+    <string name="unknown_artist">Unknown Artist</string>
+
+    <!-- Categories -->
+    <string name="categories">Categories</string>
+    <string name="unsorted">Unsorted</string>
+    <string name="games">Games</string>
+    <string name="audio">Music</string>
+    <string name="video">Entertainment</string>
+    <string name="images">Photography</string>
+    <string name="social">Social</string>
+    <string name="news">News</string>
+    <string name="maps">Navigation</string>
+    <string name="productivity">Productivity</string>
+    <string name="accessibility">Accessibility</string>
+    <string name="finance">Finance</string>
+    <string name="health">Health</string>
+    <string name="personalization">Personalization</string>
+    <string name="sports">Sports</string>
+
+    <!-- Applications -->
+    <string name="uninstall">Uninstall</string>
+    <string name="hide">Hide</string>
+    <string name="customize">Customize</string>
+    <string name="category">Category</string>
+    <string name="category_name">Category name</string>
+    <string name="available_icons">Available icons</string>
+    <string name="application_label">Label</string>
+    <string name="category_name_warning">This category already exists.</string>
+    <string name="application_label_warning">Label must be at least one character long.</string>
+    <string name="category_warning">This will create a new category with the provided name.</string>
+
+    <!-- Briefing -->
+    <string name="briefing">Your briefing</string>
+    <string name="briefing_configurator">Briefing</string>
+    <string name="import_feed">Import a feed</string>
+    <string name="link_feed">Import</string>
+    <string name="unknown_feed">Unknown Feed</string>
+    <string name="invalid_url">Invalid URL</string>
+    <string name="invalid_rss">Not a feed</string>
+    <string name="rename_feed">Rename</string>
+    <string name="feed_name">Feed name</string>
+    <string name="feed_warning">Name must be at least one character long.</string>
+    <string name="link">Feed link</string>
+    <string name="fetching_feed">Fetching</string>
+    <string name="no_connection">No internet connection</string>
+    <string name="already_subscribed">You are already subscribed to this feed!</string>
+
+    <!-- Search -->
+    <string name="search_on">Search on</string>
+    <string name="searching">Searching…</string>
+    <string name="search_hidden_apps">Search hidden apps</string>
+    <string name="unauthorized">Kagi servers reported unauthorized access. Is your API key valid?</string>
+    <string name="to_search">to search with Kagi</string>
+    <string name="kagi_dependency">Kovra relies on data supplied by Kagi to provide search results.</string>
+    <string name="kagi_api_key">Kagi API key</string>
+    <string name="api_key">API key</string>
+
+    <!-- Keyboard -->
+    <string name="done">Done</string>
+
+    <!-- Weather -->
+    <string name="clear_sky">Clear</string>
+    <string name="cloudy">Cloudy</string>
+    <string name="fair">Fair</string>
+    <string name="fog">Fog</string>
+    <string name="heavy_rain">Heavy rain</string>
+    <string name="heavy_rain_and_thunder">Heavy rain and thunder</string>
+    <string name="heavy_rain_showers">Heavy rain showers</string>
+    <string name="heavy_rain_showers_and_thunder">Heavy rain showers and thunder</string>
+    <string name="heavy_sleet">Heavy sleet</string>
+    <string name="heavy_sleet_and_thunder">Heavy sleet and thunder</string>
+    <string name="heavy_sleet_showers">Heavy sleet showers</string>
+    <string name="heavy_sleet_showers_and_thunder">Heavy sleet showers and thunder</string>
+    <string name="heavy_snow">Heavy snow</string>
+    <string name="heavy_snow_and_thunder">Heavy snow and thunder</string>
+    <string name="heavy_snow_showers">Heavy snow showers</string>
+    <string name="heavy_snow_showers_and_thunder">Heavy snow showers and thunder</string>
+    <string name="light_rain">Light rain</string>
+    <string name="light_rain_and_thunder">Light rain and thunder</string>
+    <string name="light_rain_showers">Light rain showers</string>
+    <string name="light_rain_showers_and_thunder">Light rain showers and thunder</string>
+    <string name="light_sleet">Light sleet</string>
+    <string name="light_sleet_and_thunder">Light sleet and thunder</string>
+    <string name="light_sleet_showers">Light sleet showers</string>
+    <string name="light_snow">Light snow</string>
+    <string name="light_snow_and_thunder">Light snow and thunder</string>
+    <string name="light_snow_showers">Light snow showers</string>
+    <string name="light_sleet_showers_and_thunder">Light sleet showers and thunder</string>
+    <string name="light_snow_showers_and_thunder">Light snow showers and thunder</string>
+    <string name="partly_cloudy">Partly cloudy</string>
+    <string name="rain">Rain</string>
+    <string name="rain_and_thunder">Rain and thunder</string>
+    <string name="rain_showers">Rain showers</string>
+    <string name="rain_showers_and_thunder">Rain showers and thunder</string>
+    <string name="sleet">Sleet</string>
+    <string name="sleet_and_thunder">Sleet and thunder</string>
+    <string name="sleet_showers">Sleet showers</string>
+    <string name="sleet_showers_and_thunder">Sleet showers and thunder</string>
+    <string name="snow">Snow</string>
+    <string name="snow_and_thunder">Snow and thunder</string>
+    <string name="snow_showers">Snow showers</string>
+    <string name="snow_showers_and_thunder">Snow showers and thunder</string>
+    <string name="weather_source">Source: met.no</string>
+
+    <!-- Accessibility service -->
+    <string name="accessibility_service_description">The service has the soul purpose of enabling lock screen gesture on the home screen. It does not collect or share data with any third party.</string>
+</resources>

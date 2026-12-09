@@ -1,0 +1,17 @@
+-keep class android.app.WallpaperManager { *; }
+-keep class android.animation.LayoutTransition { *; }
+-keep class org.chickenhook.restrictionbypass.** { *; }
+-keep class com.ctc.wstx.stax.** { *; }
+-keep class com.kovra.launcher.sheet.SheetDialogFragment { *; }
+-keep class com.kovra.launcher.sheet.drawer.dialog.ApplicationsDialog { *; }
+-keep class com.kovra.launcher.sheet.widgets.dialog.WidgetsDialog { *; }
+-keep class com.kovra.launcher.sheet.briefing.dialog.BriefingDialog { *; }
+
+-keepattributes Signature
+
+-dontwarn aQute.bnd.annotation.spi.ServiceProvider
+-dontwarn org.osgi.util.tracker.ServiceTracker
+-dontwarn org.apache.geronimo.osgi.registry.api.ProviderRegistry
+
+-dontusemixedcaseclassnames
+-dontobfuscate

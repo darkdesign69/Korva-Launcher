@@ -1,0 +1,206 @@
+<resources>
+    <string name="unavailable">Indisponible</string>
+    <string name="default_text">Par défaut</string>
+    <string name="about">À propos</string>
+    <string name="remove">Supprimer</string>
+    <string name="licenses">Licences</string>
+    <string name="restart">Redémarrer</string>
+    <string name="drawer">Tiroir d’applications</string>
+    <string name="search">Rechercher</string>
+    <string name="miscellaneous">Divers</string>
+    <string name="apps">Applications</string>
+    <string name="personal">Personnel</string>
+    <string name="managed">Géré</string>
+    <string name="something_went_wrong">Une erreur est survenue !</string>
+    <string name="refresh">Actualiser</string>
+
+    <string name="home_no_space_warning">Pas assez d’espace sur l’écran d’accueil !</string>
+
+    <string name="settings">Paramètres d’accueil</string>
+    <string name="wallpaper">Fond d’écran et style</string>
+    <string name="rearrange">Réorganiser</string>
+
+    <string name="preferences">Préférences</string>
+    <string name="notification_dots">Points de notification</string>
+    <string name="vibrations">Vibrations</string>
+    <string name="theme">Thème</string>
+    <string name="pages">Gestionnaire de pages</string>
+    <string name="home">Écran d’accueil</string>
+    <string name="search_engine">Moteur de recherche</string>
+    <string name="search_results">Résultats de recherche</string>
+    <string name="kagi_integration">Propulsé par Kagi</string>
+    <string name="hide_applications">Masquer des applications</string>
+    <string name="hide_applications_hint">Cliquez pour masquer ou afficher</string>
+    <string name="low_spec">Mode basse performance</string>
+    <string name="low_spec_description">Activé par défaut lorsque l’économiseur de batterie est activé.</string>
+    <string name="icons">Icônes</string>
+    <string name="system_launcher">Réassigner le lanceur système</string>
+    <string name="app_info">Infos sur l’app</string>
+
+    <string name="media_player">Lecteur multimédia</string>
+    <string name="pinned_category">Catégorie épinglée</string>
+    <string name="lock_gesture">Double-clic pour verrouiller</string>
+    <string name="legacy_lock_animation">Animation de verrouillage classique</string>
+    <string name="imperial_units">Unités impériales</string>
+    <string name="weather_forecast">Prévisions météo</string>
+    <string name="weather_location">Lieu</string>
+    <string name="location_ip_based">Géolocalisation IP (Approximative)</string>
+    <string name="precise_location">Position actuelle (Précise)</string>
+    <string name="search_shortcut">Raccourci de recherche</string>
+    <string name="clock">Horloge</string>
+    <string name="background">Arrière-plan</string>
+    <string name="weather">Météo</string>
+    <string name="lock">verrouiller</string>
+
+    <string name="default_position">Position par défaut</string>
+    <string name="left">Gauche</string>
+    <string name="top">Haut</string>
+    <string name="right">Droite</string>
+    <string name="bottom">Bas</string>
+    <string name="add">Ajouter</string>
+
+    <string name="return_button">Retour</string>
+    <string name="proceed_button">Continuer</string>
+
+    <string name="read_notifications">Lire les notifications</string>
+    <string name="notifications_access">Kovra nécessite l’accès aux notifications pour fonctionner.</string>
+
+    <string name="location_reasoning">Veuillez autoriser l’accès à la localisation dans les paramètres système.</string>
+
+    <string name="use_accessibility">Utiliser l’accessibilité</string>
+    <string name="accessibility_notice">Kovra nécessite l’accès aux services d’accessibilité pour fonctionner.</string>
+
+    <string name="dynamic">Dynamique</string>
+    <string name="monochrome">Monochrome</string>
+    <string name="red">Rouge</string>
+    <string name="orange">Orange</string>
+    <string name="yellow">Jaune</string>
+    <string name="lime">Citron vert</string>
+    <string name="green">Vert</string>
+    <string name="turquoise">Turquoise</string>
+    <string name="cyan">Cyan</string>
+    <string name="blue">Bleu</string>
+    <string name="purple">Violet</string>
+    <string name="pink">Rose</string>
+    <string name="dark">Sombre</string>
+    <string name="force_dark">Forcer le mode sombre</string>
+
+    <string name="corner_radius">Rayon des coins</string>
+    <string name="regular">Régulier</string>
+    <string name="squircle">Squircle</string>
+    <string name="components">composants</string>
+    <string name="calculating">Calcul en cours…</string>
+
+    <string name="hidden_apps">Applications masquées</string>
+
+    <string name="license">Licence</string>
+    <string name="main_dependencies">Dépendances principales</string>
+    <string name="all_dependencies">Toutes les dépendances</string>
+
+    <string name="nothing_here_yet">Rien ici pour le moment !</string>
+    <string name="create_a_widget">Ajouter un widget</string>
+    <string name="configure_widget">Configurer le widget</string>
+    <string name="widgets">Widgets</string>
+    <string name="widget_one">widget</string>
+    <string name="widget_many">widgets</string>
+
+    <string name="unknown_artist">Artiste inconnu</string>
+
+    <string name="categories">Catégories</string>
+    <string name="unsorted">Non classé</string>
+    <string name="games">Jeux</string>
+    <string name="audio">Musique</string>
+    <string name="video">Divertissement</string>
+    <string name="images">Photographie</string>
+    <string name="social">Social</string>
+    <string name="news">Actualités</string>
+    <string name="maps">Navigation</string>
+    <string name="productivity">Productivité</string>
+    <string name="accessibility">Accessibilité</string>
+    <string name="finance">Finance</string>
+    <string name="health">Santé</string>
+    <string name="personalization">Personnalisation</string>
+    <string name="sports">Sports</string>
+
+    <string name="uninstall">Désinstaller</string>
+    <string name="hide">Masquer</string>
+    <string name="customize">Personnaliser</string>
+    <string name="category">Catégorie</string>
+    <string name="category_name">Nom de la catégorie</string>
+    <string name="available_icons">Icônes disponibles</string>
+    <string name="application_label">Étiquette</string>
+    <string name="category_name_warning">Cette catégorie existe déjà.</string>
+    <string name="application_label_warning">L’étiquette doit contenir au moins un caractère.</string>
+    <string name="category_warning">Ceci créera une nouvelle catégorie avec le nom fourni.</string>
+
+    <string name="briefing">Votre briefing</string>
+    <string name="briefing_configurator">Briefing</string>
+    <string name="import_feed">Importer un flux</string>
+    <string name="link_feed">Importer</string>
+    <string name="unknown_feed">Flux inconnu</string>
+    <string name="invalid_url">URL invalide</string>
+    <string name="invalid_rss">Pas un flux RSS</string>
+    <string name="rename_feed">Renommer</string>
+    <string name="feed_name">Nom du flux</string>
+    <string name="feed_warning">Le nom doit contenir au moins un caractère.</string>
+    <string name="link">Lien du flux</string>
+    <string name="fetching_feed">Récupération</string>
+    <string name="no_connection">Pas de connexion internet</string>
+    <string name="already_subscribed">Vous êtes déjà abonné à ce flux !</string>
+
+    <string name="search_on">Rechercher sur</string>
+    <string name="searching">Recherche…</string>
+    <string name="search_hidden_apps">Rechercher dans les apps masquées</string>
+    <string name="unauthorized">Les serveurs Kagi ont signalé un accès non autorisé. Votre clé API est-elle valide ?</string>
+    <string name="to_search">pour rechercher avec Kagi</string>
+    <string name="kagi_dependency">Kovra dépend des données fournies par Kagi pour les résultats de recherche.</string>
+    <string name="kagi_api_key">Clé API Kagi</string>
+    <string name="api_key">Clé API</string>
+
+    <string name="done">Terminé</string>
+
+    <string name="clear_sky">Ciel dégagé</string>
+    <string name="cloudy">Nuageux</string>
+    <string name="fair">Beau temps</string>
+    <string name="fog">Brouillard</string>
+    <string name="heavy_rain">Pluie forte</string>
+    <string name="heavy_rain_and_thunder">Pluie forte et orages</string>
+    <string name="heavy_rain_showers">Averses fortes</string>
+    <string name="heavy_rain_showers_and_thunder">Averses fortes et orages</string>
+    <string name="heavy_sleet">Neige fondue forte</string>
+    <string name="heavy_sleet_and_thunder">Neige fondue forte et orages</string>
+    <string name="heavy_sleet_showers">Averses de neige fondue fortes</string>
+    <string name="heavy_sleet_showers_and_thunder">Averses de neige fondue fortes et orages</string>
+    <string name="heavy_snow">Neige forte</string>
+    <string name="heavy_snow_and_thunder">Neige forte et orages</string>
+    <string name="heavy_snow_showers">Averses de neige fortes</string>
+    <string name="heavy_snow_showers_and_thunder">Averses de neige fortes et orages</string>
+    <string name="light_rain">Pluie légère</string>
+    <string name="light_rain_and_thunder">Pluie légère et orages</string>
+    <string name="light_rain_showers">Averses légères</string>
+    <string name="light_rain_showers_and_thunder">Averses légères et orages</string>
+    <string name="light_sleet">Neige fondue légère</string>
+    <string name="light_sleet_and_thunder">Neige fondue légère et orages</string>
+    <string name="light_sleet_showers">Averses de neige fondue légères</string>
+    <string name="light_snow">Neige légère</string>
+    <string name="light_snow_and_thunder">Neige légère et orages</string>
+    <string name="light_snow_showers">Averses de neige légères</string>
+    <string name="light_sleet_showers_and_thunder">Averses de neige fondue légères et orages</string>
+    <string name="light_snow_showers_and_thunder">Averses de neige légères et orages</string>
+    <string name="partly_cloudy">Partiellement nuageux</string>
+    <string name="rain">Pluie</string>
+    <string name="rain_and_thunder">Pluie et orages</string>
+    <string name="rain_showers">Averses</string>
+    <string name="rain_showers_and_thunder">Averses et orages</string>
+    <string name="sleet">Neige fondue</string>
+    <string name="sleet_and_thunder">Neige fondue et orages</string>
+    <string name="sleet_showers">Averses de neige fondue</string>
+    <string name="sleet_showers_and_thunder">Averses de neige fondue et orages</string>
+    <string name="snow">Neige</string>
+    <string name="snow_and_thunder">Neige et orages</string>
+    <string name="snow_showers">Averses de neige</string>
+    <string name="snow_showers_and_thunder">Averses de neige et orages</string>
+    <string name="weather_source">Source : met.no</string>
+
+    <string name="accessibility_service_description">Ce service a pour seul but de permettre le geste de verrouillage de l’écran sur l’écran d’accueil. Il ne collecte ni ne partage aucune donnée avec des tiers.</string>
+</resources>

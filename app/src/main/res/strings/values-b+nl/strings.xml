@@ -1,0 +1,206 @@
+<resources>
+    <string name="unavailable">Niet beschikbaar</string>
+    <string name="default_text">Standaard</string>
+    <string name="about">Info</string>
+    <string name="remove">Verwijderen</string>
+    <string name="licenses">Licenties</string>
+    <string name="restart">Herstarten</string>
+    <string name="drawer">App-lade</string>
+    <string name="search">Zoeken</string>
+    <string name="miscellaneous">Diversen</string>
+    <string name="apps">Applicaties</string>
+    <string name="personal">Persoonlijk</string>
+    <string name="managed">Beheerd</string>
+    <string name="something_went_wrong">Er is iets misgegaan!</string>
+    <string name="refresh">Vernieuwen</string>
+
+    <string name="home_no_space_warning">Geen ruimte beschikbaar op het startscherm om dit item toe te voegen!</string>
+
+    <string name="settings">Instellingen startscherm</string>
+    <string name="wallpaper">Achtergrond &amp; Stijl</string>
+    <string name="rearrange">Herschikken</string>
+
+    <string name="preferences">Voorkeuren</string>
+    <string name="notification_dots">Meldingsstippen</string>
+    <string name="vibrations">Trillingen</string>
+    <string name="theme">Thema</string>
+    <string name="pages">Paginabeheer</string>
+    <string name="home">Startscherm</string>
+    <string name="search_engine">Zoekmachine</string>
+    <string name="search_results">Zoekresultaten</string>
+    <string name="kagi_integration">Aangedreven door Kagi</string>
+    <string name="hide_applications">Applicaties verbergen</string>
+    <string name="hide_applications_hint">Klik om te verbergen of tonen</string>
+    <string name="low_spec">Besparingsmodus</string>
+    <string name="low_spec_description">Standaard ingeschakeld als batterijbesparing aan staat.</string>
+    <string name="icons">Pictogrammen</string>
+    <string name="system_launcher">Systeemlauncher opnieuw toewijzen</string>
+    <string name="app_info">App-info</string>
+
+    <string name="media_player">Mediaspeler</string>
+    <string name="pinned_category">Vastgezette categorie</string>
+    <string name="lock_gesture">Dubbeltik om te vergrendelen</string>
+    <string name="legacy_lock_animation">Klassieke vergrendelanimatie</string>
+    <string name="imperial_units">Imperiale eenheden</string>
+    <string name="weather_forecast">Weersverwachting</string>
+    <string name="weather_location">Locatie</string>
+    <string name="location_ip_based">IP-geolocatie (Bij benadering)</string>
+    <string name="precise_location">Huidige locatie (Exact)</string>
+    <string name="search_shortcut">Zoeksnelkoppeling</string>
+    <string name="clock">Klok</string>
+    <string name="background">Achtergrond</string>
+    <string name="weather">Weer</string>
+    <string name="lock">vergrendelen</string>
+
+    <string name="default_position">Standaardpositie</string>
+    <string name="left">Links</string>
+    <string name="top">Boven</string>
+    <string name="right">Rechts</string>
+    <string name="bottom">Onder</string>
+    <string name="add">Toevoegen</string>
+
+    <string name="return_button">Terug</string>
+    <string name="proceed_button">Doorgaan</string>
+
+    <string name="read_notifications">Meldingen lezen</string>
+    <string name="notifications_access">Kovra heeft toegang tot meldingen nodig om deze functie te laten werken.</string>
+
+    <string name="location_reasoning">Sta locatietoegang toe in de systeeminstellingen.</string>
+
+    <string name="use_accessibility">Toegankelijkheid gebruiken</string>
+    <string name="accessibility_notice">Kovra heeft toegang tot toegankelijkheidsservices nodig om deze functie te laten werken.</string>
+
+    <string name="dynamic">Dynamisch</string>
+    <string name="monochrome">Monochroom</string>
+    <string name="red">Rood</string>
+    <string name="orange">Oranje</string>
+    <string name="yellow">Geel</string>
+    <string name="lime">Limoen</string>
+    <string name="green">Groen</string>
+    <string name="turquoise">Turquoise</string>
+    <string name="cyan">Cyaan</string>
+    <string name="blue">Blauw</string>
+    <string name="purple">Paars</string>
+    <string name="pink">Roze</string>
+    <string name="dark">Donker</string>
+    <string name="force_dark">Donkere modus forceren</string>
+
+    <string name="corner_radius">Hoekstraal</string>
+    <string name="regular">Regulier</string>
+    <string name="squircle">Squircle</string>
+    <string name="components">componenten</string>
+    <string name="calculating">Berekenen…</string>
+
+    <string name="hidden_apps">Verborgen apps</string>
+
+    <string name="license">Licentie</string>
+    <string name="main_dependencies">Belangrijkste afhankelijkheden</string>
+    <string name="all_dependencies">Alle afhankelijkheden</string>
+
+    <string name="nothing_here_yet">Nog niets hier!</string>
+    <string name="create_a_widget">Widget toevoegen</string>
+    <string name="configure_widget">Widget configureren</string>
+    <string name="widgets">Widgets</string>
+    <string name="widget_one">widget</string>
+    <string name="widget_many">widgets</string>
+
+    <string name="unknown_artist">Onbekende artiest</string>
+
+    <string name="categories">Categorieën</string>
+    <string name="unsorted">Ongeordend</string>
+    <string name="games">Games</string>
+    <string name="audio">Muziek</string>
+    <string name="video">Entertainment</string>
+    <string name="images">Fotografie</string>
+    <string name="social">Sociaal</string>
+    <string name="news">Nieuws</string>
+    <string name="maps">Navigatie</string>
+    <string name="productivity">Productiviteit</string>
+    <string name="accessibility">Toegankelijkheid</string>
+    <string name="finance">Financiën</string>
+    <string name="health">Gezondheid</string>
+    <string name="personalization">Personalisatie</string>
+    <string name="sports">Sport</string>
+
+    <string name="uninstall">Verwijderen</string>
+    <string name="hide">Verbergen</string>
+    <string name="customize">Aanpassen</string>
+    <string name="category">Categorie</string>
+    <string name="category_name">Categorienaam</string>
+    <string name="available_icons">Beschikbare pictogrammen</string>
+    <string name="application_label">Label</string>
+    <string name="category_name_warning">Deze categorie bestaat al.</string>
+    <string name="application_label_warning">Het label moet minstens één teken lang zijn.</string>
+    <string name="category_warning">Dit maakt een nieuwe categorie aan met de opgegeven naam.</string>
+
+    <string name="briefing">Jouw briefing</string>
+    <string name="briefing_configurator">Briefing</string>
+    <string name="import_feed">Feed importeren</string>
+    <string name="link_feed">Importeren</string>
+    <string name="unknown_feed">Onbekende feed</string>
+    <string name="invalid_url">Ongeldige URL</string>
+    <string name="invalid_rss">Geen feed</string>
+    <string name="rename_feed">Hernoemen</string>
+    <string name="feed_name">Feednaam</string>
+    <string name="feed_warning">De naam moet minstens één teken lang zijn.</string>
+    <string name="link">Feedlink</string>
+    <string name="fetching_feed">Ophalen</string>
+    <string name="no_connection">Geen internetverbinding</string>
+    <string name="already_subscribed">Je bent al geabonneerd op deze feed!</string>
+
+    <string name="search_on">Zoeken op</string>
+    <string name="searching">Zoeken…</string>
+    <string name="search_hidden_apps">Verborgen apps doorzoeken</string>
+    <string name="unauthorized">Kagi-servers melden ongeoorloofde toegang. Is je API-sleutel geldig?</string>
+    <string name="to_search">om te zoeken met Kagi</string>
+    <string name="kagi_dependency">Kovra vertrouwt op gegevens van Kagi om zoekresultaten te tonen.</string>
+    <string name="kagi_api_key">Kagi API-sleutel</string>
+    <string name="api_key">API-sleutel</string>
+
+    <string name="done">Gereed</string>
+
+    <string name="clear_sky">Helder</string>
+    <string name="cloudy">Bewolkt</string>
+    <string name="fair">Licht bewolkt</string>
+    <string name="fog">Mist</string>
+    <string name="heavy_rain">Zware regen</string>
+    <string name="heavy_rain_and_thunder">Zware regen en onweer</string>
+    <string name="heavy_rain_showers">Zware regenbuien</string>
+    <string name="heavy_rain_showers_and_thunder">Zware regenbuien en onweer</string>
+    <string name="heavy_sleet">Zware natte sneeuw</string>
+    <string name="heavy_sleet_and_thunder">Zware natte sneeuw en onweer</string>
+    <string name="heavy_sleet_showers">Zware natte sneeuwbuien</string>
+    <string name="heavy_sleet_showers_and_thunder">Zware natte sneeuwbuien en onweer</string>
+    <string name="heavy_snow">Zware sneeuwval</string>
+    <string name="heavy_snow_and_thunder">Zware sneeuwval en onweer</string>
+    <string name="heavy_snow_showers">Zware sneeuwbuien</string>
+    <string name="heavy_snow_showers_and_thunder">Zware sneeuwbuien en onweer</string>
+    <string name="light_rain">Lichte regen</string>
+    <string name="light_rain_and_thunder">Lichte regen en onweer</string>
+    <string name="light_rain_showers">Lichte regenbuien</string>
+    <string name="light_rain_showers_and_thunder">Lichte regenbuien en onweer</string>
+    <string name="light_sleet">Lichte natte sneeuw</string>
+    <string name="light_sleet_and_thunder">Lichte natte sneeuw en onweer</string>
+    <string name="light_sleet_showers">Lichte natte sneeuwbuien</string>
+    <string name="light_snow">Lichte sneeuwval</string>
+    <string name="light_snow_and_thunder">Lichte sneeuwval en onweer</string>
+    <string name="light_snow_showers">Lichte sneeuwbuien</string>
+    <string name="light_sleet_showers_and_thunder">Lichte natte sneeuwbuien en onweer</string>
+    <string name="light_snow_showers_and_thunder">Lichte sneeuwbuien en onweer</string>
+    <string name="partly_cloudy">Gedeeltelijk bewolkt</string>
+    <string name="rain">Regen</string>
+    <string name="rain_and_thunder">Regen en onweer</string>
+    <string name="rain_showers">Regenbuien</string>
+    <string name="rain_showers_and_thunder">Regenbuien en onweer</string>
+    <string name="sleet">Natte sneeuw</string>
+    <string name="sleet_and_thunder">Natte sneeuw en onweer</string>
+    <string name="sleet_showers">Natte sneeuwbuien</string>
+    <string name="sleet_showers_and_thunder">Natte sneeuwbuien en onweer</string>
+    <string name="snow">Sneeuw</string>
+    <string name="snow_and_thunder">Sneeuw en onweer</string>
+    <string name="snow_showers">Sneeuwbuien</string>
+    <string name="snow_showers_and_thunder">Sneeuwbuien en onweer</string>
+    <string name="weather_source">Bron: met.no</string>
+
+    <string name="accessibility_service_description">De service heeft als enig doel het inschakelen van het vergrendelgebaar op het startscherm. Er worden geen gegevens verzameld of gedeeld met derden.</string>
+</resources>

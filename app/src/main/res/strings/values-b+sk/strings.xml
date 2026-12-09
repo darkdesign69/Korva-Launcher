@@ -1,0 +1,206 @@
+<resources>
+    <string name="unavailable">Nedostupné</string>
+    <string name="default_text">Predvolené</string>
+    <string name="about">Informácie</string>
+    <string name="remove">Odstrániť</string>
+    <string name="licenses">Licencie</string>
+    <string name="restart">Reštartovať</string>
+    <string name="drawer">Zásuvka aplikácií</string>
+    <string name="search">Hľadať</string>
+    <string name="miscellaneous">Rôzne</string>
+    <string name="apps">Aplikácie</string>
+    <string name="personal">Osobné</string>
+    <string name="managed">Spravované</string>
+    <string name="something_went_wrong">Niečo sa pokazilo!</string>
+    <string name="refresh">Obnoviť</string>
+
+    <string name="home_no_space_warning">Na domovskej obrazovke nie je dostatok miesta na pridanie tejto položky!</string>
+
+    <string name="settings">Nastavenia plochy</string>
+    <string name="wallpaper">Tapeta a štýl</string>
+    <string name="rearrange">Preusporiadať</string>
+
+    <string name="preferences">Predvoľby</string>
+    <string name="notification_dots">Bodky upozornení</string>
+    <string name="vibrations">Vibrácie</string>
+    <string name="theme">Téma</string>
+    <string name="pages">Správca stránok</string>
+    <string name="home">Úvodná obrazovka</string>
+    <string name="search_engine">Vyhľadávač</string>
+    <string name="search_results">Výsledky vyhľadávania</string>
+    <string name="kagi_integration">Beží na systéme Kagi</string>
+    <string name="hide_applications">Skryť aplikácie</string>
+    <string name="hide_applications_hint">Kliknutím skryjete alebo zobrazíte</string>
+    <string name="low_spec">Režim pre slabšie zariadenia</string>
+    <string name="low_spec_description">Predvolene povolené pri zapnutom šetriči batérie.</string>
+    <string name="icons">Ikony</string>
+    <string name="system_launcher">Zmeniť predvolený launcher</string>
+    <string name="app_info">Informácie o aplikácii</string>
+
+    <string name="media_player">Prehrávač médií</string>
+    <string name="pinned_category">Pripnutá kategória</string>
+    <string name="lock_gesture">Dvojitým klepnutím zamknúť</string>
+    <string name="legacy_lock_animation">Pôvodná animácia uzamknutia</string>
+    <string name="imperial_units">Imperiálne jednotky</string>
+    <string name="weather_forecast">Predpoveď počasia</string>
+    <string name="weather_location">Lokalita</string>
+    <string name="location_ip_based">Geolokácia IP (približná)</string>
+    <string name="precise_location">Aktuálna poloha (presná)</string>
+    <string name="search_shortcut">Skratka vyhľadávania</string>
+    <string name="clock">Hodiny</string>
+    <string name="background">Pozadie</string>
+    <string name="weather">Počasie</string>
+    <string name="lock">zamknúť</string>
+
+    <string name="default_position">Predvolená pozícia</string>
+    <string name="left">Vľavo</string>
+    <string name="top">Hore</string>
+    <string name="right">Vpravo</string>
+    <string name="bottom">Dole</string>
+    <string name="add">Pridať</string>
+
+    <string name="return_button">Návrat</string>
+    <string name="proceed_button">Pokračovať</string>
+
+    <string name="read_notifications">Čítať upozornenia</string>
+    <string name="notifications_access">Na fungovanie tejto funkcie potrebuje Kovra prístup k upozorneniam.</string>
+
+    <string name="location_reasoning">Povoľte prístup k polohe v nastaveniach systému.</string>
+
+    <string name="use_accessibility">Použiť zjednodušenie ovládania</string>
+    <string name="accessibility_notice">Na fungovanie tejto funkcie potrebuje Kovra prístup k službám zjednodušenia ovládania.</string>
+
+    <string name="dynamic">Dynamická</string>
+    <string name="monochrome">Monochromatická</string>
+    <string name="red">Červená</string>
+    <string name="orange">Oranžová</string>
+    <string name="yellow">Žltá</string>
+    <string name="lime">Limetková</string>
+    <string name="green">Zelená</string>
+    <string name="turquoise">Tyrkysová</string>
+    <string name="cyan">Azúrová</string>
+    <string name="blue">Modrá</string>
+    <string name="purple">Fialová</string>
+    <string name="pink">Ružová</string>
+    <string name="dark">Tmavá</string>
+    <string name="force_dark">Vynútiť tmavý režim</string>
+
+    <string name="corner_radius">Polomer rohov</string>
+    <string name="regular">Pravidelné</string>
+    <string name="squircle">Squircle</string>
+    <string name="components">komponenty</string>
+    <string name="calculating">Počíta sa…</string>
+
+    <string name="hidden_apps">Skryté aplikácie</string>
+
+    <string name="license">Licencia</string>
+    <string name="main_dependencies">Hlavné závislosti</string>
+    <string name="all_dependencies">Všetky závislosti</string>
+
+    <string name="nothing_here_yet">Zatiaľ tu nič nie je!</string>
+    <string name="create_a_widget">Pridať widget</string>
+    <string name="configure_widget">Konfigurovať widget</string>
+    <string name="widgets">Widgety</string>
+    <string name="widget_one">widget</string>
+    <string name="widget_many">widgety</string>
+
+    <string name="unknown_artist">Neznámy umelec</string>
+
+    <string name="categories">Kategórie</string>
+    <string name="unsorted">Nezaradené</string>
+    <string name="games">Hry</string>
+    <string name="audio">Hudba</string>
+    <string name="video">Zábava</string>
+    <string name="images">Fotografia</string>
+    <string name="social">Sociálne siete</string>
+    <string name="news">Správy</string>
+    <string name="maps">Navigácia</string>
+    <string name="productivity">Produktivita</string>
+    <string name="accessibility">Zjednodušenie ovládania</string>
+    <string name="finance">Financie</string>
+    <string name="health">Zdravie</string>
+    <string name="personalization">Personalizácia</string>
+    <string name="sports">Šport</string>
+
+    <string name="uninstall">Odinštalovať</string>
+    <string name="hide">Skryť</string>
+    <string name="customize">Prispôsobiť</string>
+    <string name="category">Kategória</string>
+    <string name="category_name">Názov kategórie</string>
+    <string name="available_icons">Dostupné ikony</string>
+    <string name="application_label">Popis</string>
+    <string name="category_name_warning">Táto kategória už existuje.</string>
+    <string name="application_label_warning">Popis musí mať aspoň jeden znak.</string>
+    <string name="category_warning">Tým sa vytvorí nová kategória s poskytnutým názvom.</string>
+
+    <string name="briefing">Vaše zhrnutie</string>
+    <string name="briefing_configurator">Zhrnutie</string>
+    <string name="import_feed">Importovať kanál</string>
+    <string name="link_feed">Importovať</string>
+    <string name="unknown_feed">Neznámy kanál</string>
+    <string name="invalid_url">Neplatná adresa URL</string>
+    <string name="invalid_rss">Nie je to kanál</string>
+    <string name="rename_feed">Premenovať</string>
+    <string name="feed_name">Názov kanála</string>
+    <string name="feed_warning">Názov musí mať aspoň jeden znak.</string>
+    <string name="link">Odkaz na kanál</string>
+    <string name="fetching_feed">Načítava sa</string>
+    <string name="no_connection">Žiadne internetové pripojenie</string>
+    <string name="already_subscribed">Tento kanál už odoberáte!</string>
+
+    <string name="search_on">Hľadať v</string>
+    <string name="searching">Hľadá sa…</string>
+    <string name="search_hidden_apps">Hľadať skryté aplikácie</string>
+    <string name="unauthorized">Servery Kagi nahlásili neoprávnený prístup. Je váš kľúč API platný?</string>
+    <string name="to_search">na vyhľadávanie pomocou Kagi</string>
+    <string name="kagi_dependency">Kovra sa pri poskytovaní výsledkov vyhľadávania spolieha na údaje dodávané spoločnosťou Kagi.</string>
+    <string name="kagi_api_key">Kľúč API Kagi</string>
+    <string name="api_key">Kľúč API</string>
+
+    <string name="done">Hotovo</string>
+
+    <string name="clear_sky">Jasno</string>
+    <string name="cloudy">Zamračené</string>
+    <string name="fair">Jasno</string>
+    <string name="fog">Hmla</string>
+    <string name="heavy_rain">Silný dážď</string>
+    <string name="heavy_rain_and_thunder">Silný dážď a búrky</string>
+    <string name="heavy_rain_showers">Silné prehánky</string>
+    <string name="heavy_rain_showers_and_thunder">Silné prehánky a búrky</string>
+    <string name="heavy_sleet">Silný dážď so snehom</string>
+    <string name="heavy_sleet_and_thunder">Silný dážď so snehom a búrky</string>
+    <string name="heavy_sleet_showers">Silné prehánky dažďa so snehom</string>
+    <string name="heavy_sleet_showers_and_thunder">Silné prehánky dažďa so snehom a búrky</string>
+    <string name="heavy_snow">Silné sneženie</string>
+    <string name="heavy_snow_and_thunder">Silné sneženie a búrky</string>
+    <string name="heavy_snow_showers">Silné snehové prehánky</string>
+    <string name="heavy_snow_showers_and_thunder">Silné snehové prehánky a búrky</string>
+    <string name="light_rain">Slabý dážď</string>
+    <string name="light_rain_and_thunder">Slabý dážď a búrky</string>
+    <string name="light_rain_showers">Slabé prehánky</string>
+    <string name="light_rain_showers_and_thunder">Slabé prehánky a búrky</string>
+    <string name="light_sleet">Slabý dážď so snehom</string>
+    <string name="light_sleet_and_thunder">Slabý dážď so snehom a búrky</string>
+    <string name="light_sleet_showers">Slabé prehánky dažďa so snehom</string>
+    <string name="light_snow">Slabé sneženie</string>
+    <string name="light_snow_and_thunder">Slabé sneženie a búrky</string>
+    <string name="light_snow_showers">Slabé snehové prehánky</string>
+    <string name="light_sleet_showers_and_thunder">Slabé prehánky dažďa so snehom a búrky</string>
+    <string name="light_snow_showers_and_thunder">Slabé snehové prehánky a búrky</string>
+    <string name="partly_cloudy">Polooblačno</string>
+    <string name="rain">Dážď</string>
+    <string name="rain_and_thunder">Dážď a búrky</string>
+    <string name="rain_showers">Prehánky</string>
+    <string name="rain_showers_and_thunder">Prehánky a búrky</string>
+    <string name="sleet">Dážď so snehom</string>
+    <string name="sleet_and_thunder">Dážď so snehom a búrky</string>
+    <string name="sleet_showers">Prehánky dažďa so snehom</string>
+    <string name="sleet_showers_and_thunder">Prehánky dažďa so snehom a búrky</string>
+    <string name="snow">Sneh</string>
+    <string name="snow_and_thunder">Sneženie a búrky</string>
+    <string name="snow_showers">Snehové prehánky</string>
+    <string name="snow_showers_and_thunder">Snehové prehánky a búrky</string>
+    <string name="weather_source">Zdroj: met.no</string>
+
+    <string name="accessibility_service_description">Služba má jediný účel, a to povoliť gesto uzamknutia obrazovky na domovskej obrazovke. Nezhromažďuje ani nezdieľa údaje so žiadnou treťou stranou.</string>
+</resources>

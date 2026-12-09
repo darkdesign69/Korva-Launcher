@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (C) 2025 Răzvan Albu
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU General Public License as published by
+  ~ the Free Software Foundation, either version 3 of the License, or
+  ~ (at your option) any later version.
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU General Public License
+  ~ along with this program. If not, see <http://www.gnu.org/licenses/>
+  -->
+
+<resources>
+
+    <declare-styleable name="AdaptiveIconView">
+        <attr name="sizeRestricted" format="boolean" />
+        <attr name="looseClipping" format="boolean" />
+    </declare-styleable>
+
+    <declare-styleable name="WaveUnderlineTextView">
+        <attr name="waveColor" format="color" />
+    </declare-styleable>
+
+    <declare-styleable name="GlanceConstraintLayout">
+        <attr name="strokeColor" format="color" />
+        <attr name="strokeWidth" format="dimension" />
+    </declare-styleable>
+
+    <declare-styleable name="DynamicGridLayout">
+        <attr name="grid_preference_key" format="string" />
+        <attr name="grid_layout_template" format="reference" />
+        <attr name="grid_no_space_warning" format="string" />
+    </declare-styleable>
+
+    <declare-styleable name="StylizedClockView">
+        <attr name="clockTextColor" format="color" />
+        <attr name="clockBackgroundColor" format="color" />
+        <attr name="clockOutlineColor" format="color" />
+        <attr name="clockPillBackgroundColor" format="color" />
+        <attr name="clockPillForegroundColor" format="color" />
+    </declare-styleable>
+
+    <declare-styleable name="FadingEdgeLayout">
+        <attr name="edge" format="integer">
+            <flag name="top" value="1" />
+            <flag name="bottom" value="2" />
+            <flag name="left" value="4" />
+            <flag name="right" value="8" />
+        </attr>
+        <attr name="size_top" format="dimension" />
+        <attr name="size_bottom" format="dimension" />
+        <attr name="size_left" format="dimension" />
+        <attr name="size_right" format="dimension" />
+        <attr name="is_rounded" format="boolean" />
+    </declare-styleable>
+
+</resources>

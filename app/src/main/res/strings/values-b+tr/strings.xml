@@ -1,0 +1,206 @@
+<resources>
+    <string name="unavailable">Kullanılamıyor</string>
+    <string name="default_text">Varsayılan</string>
+    <string name="about">Bilgi</string>
+    <string name="remove">Kaldır</string>
+    <string name="licenses">Lisanslar</string>
+    <string name="restart">Yeniden Başlat</string>
+    <string name="drawer">Uygulama Çekmecesi</string>
+    <string name="search">Ara</string>
+    <string name="miscellaneous">Çeşitli</string>
+    <string name="apps">Uygulamalar</string>
+    <string name="personal">Kişisel</string>
+    <string name="managed">Yönetilen</string>
+    <string name="something_went_wrong">Bir şeyler yanlış gitti!</string>
+    <string name="refresh">Yenile</string>
+
+    <string name="home_no_space_warning">Bu öğeyi eklemek için ana ekranda yer yok!</string>
+
+    <string name="settings">Giriş Ayarları</string>
+    <string name="wallpaper">Duvar Kağıdı ve Stil</string>
+    <string name="rearrange">Yeniden Düzenle</string>
+
+    <string name="preferences">Tercihler</string>
+    <string name="notification_dots">Bildirim noktaları</string>
+    <string name="vibrations">Titreşimler</string>
+    <string name="theme">Tema</string>
+    <string name="pages">Sayfa yöneticisi</string>
+    <string name="home">Başlangıç ekranı</string>
+    <string name="search_engine">Arama motoru</string>
+    <string name="search_results">Arama sonuçları</string>
+    <string name="kagi_integration">Kagi tarafından desteklenmektedir</string>
+    <string name="hide_applications">Uygulamaları gizle</string>
+    <string name="hide_applications_hint">Gizlemek veya göstermek için tıklayın</string>
+    <string name="low_spec">Düşük özellik modu</string>
+    <string name="low_spec_description">Pil tasarrufu açık olduğunda varsayılan olarak etkindir.</string>
+    <string name="icons">Simgeler</string>
+    <string name="system_launcher">Sistem başlatıcısını yeniden ata</string>
+    <string name="app_info">Uygulama bilgisi</string>
+
+    <string name="media_player">Medya oynatıcı</string>
+    <string name="pinned_category">Sabitlenmiş kategori</string>
+    <string name="lock_gesture">Kilitlemek için çift dokunun</string>
+    <string name="legacy_lock_animation">Eski kilit animasyonu</string>
+    <string name="imperial_units">İngiliz ölçü birimleri</string>
+    <string name="weather_forecast">Hava tahmini</string>
+    <string name="weather_location">Konum</string>
+    <string name="location_ip_based">IP Coğrafi Konum (Yaklaşık)</string>
+    <string name="precise_location">Mevcut Konum (Tam)</string>
+    <string name="search_shortcut">Arama kısayolu</string>
+    <string name="clock">Saat</string>
+    <string name="background">Arka plan</string>
+    <string name="weather">Hava Durumu</string>
+    <string name="lock">kilit</string>
+
+    <string name="default_position">Varsayılan konum</string>
+    <string name="left">Sol</string>
+    <string name="top">Üst</string>
+    <string name="right">Sağ</string>
+    <string name="bottom">Alt</string>
+    <string name="add">Ekle</string>
+
+    <string name="return_button">Geri Dön</string>
+    <string name="proceed_button">Devam Et</string>
+
+    <string name="read_notifications">Bildirimleri oku</string>
+    <string name="notifications_access">Bu özelliğin çalışması için Kovra\'nun bildirimlere erişmesi gerekir.</string>
+
+    <string name="location_reasoning">Sistem ayarlarından konum erişimine izin verin.</string>
+
+    <string name="use_accessibility">Erişilebilirliği kullan</string>
+    <string name="accessibility_notice">Bu özelliğin çalışması için Kovra\'nun erişilebilirlik hizmetlerine erişmesi gerekir.</string>
+
+    <string name="dynamic">Dinamik</string>
+    <string name="monochrome">Monokrom</string>
+    <string name="red">Kırmızı</string>
+    <string name="orange">Turuncu</string>
+    <string name="yellow">Sarı</string>
+    <string name="lime">Misket Limonu</string>
+    <string name="green">Yeşil</string>
+    <string name="turquoise">Turkuaz</string>
+    <string name="cyan">Camgöbeği</string>
+    <string name="blue">Mavi</string>
+    <string name="purple">Mor</string>
+    <string name="pink">Pembe</string>
+    <string name="dark">Koyu</string>
+    <string name="force_dark">Koyu modu zorla</string>
+
+    <string name="corner_radius">Köşe yarıçapı</string>
+    <string name="regular">Normal</string>
+    <string name="squircle">Yuvarlak kare</string>
+    <string name="components">bileşenler</string>
+    <string name="calculating">Hesaplanıyor…</string>
+
+    <string name="hidden_apps">Gizli uygulamalar</string>
+
+    <string name="license">Lisans</string>
+    <string name="main_dependencies">Ana bağımlılıklar</string>
+    <string name="all_dependencies">Tüm bağımlılıklar</string>
+
+    <string name="nothing_here_yet">Henüz burada bir şey yok!</string>
+    <string name="create_a_widget">Bir widget ekle</string>
+    <string name="configure_widget">Widget\'ı yapılandır</string>
+    <string name="widgets">Widget\'lar</string>
+    <string name="widget_one">widget</string>
+    <string name="widget_many">widget\'lar</string>
+
+    <string name="unknown_artist">Bilinmeyen Sanatçı</string>
+
+    <string name="categories">Kategoriler</string>
+    <string name="unsorted">Sıralanmamış</string>
+    <string name="games">Oyunlar</string>
+    <string name="audio">Müzik</string>
+    <string name="video">Eğlence</string>
+    <string name="images">Fotoğrafçılık</string>
+    <string name="social">Sosyal</string>
+    <string name="news">Haberler</string>
+    <string name="maps">Navigasyon</string>
+    <string name="productivity">Verimlilik</string>
+    <string name="accessibility">Erişilebilirlik</string>
+    <string name="finance">Finans</string>
+    <string name="health">Sağlık</string>
+    <string name="personalization">Kişiselleştirme</string>
+    <string name="sports">Spor</string>
+
+    <string name="uninstall">Kaldır</string>
+    <string name="hide">Gizle</string>
+    <string name="customize">Özelleştir</string>
+    <string name="category">Kategori</string>
+    <string name="category_name">Kategori adı</string>
+    <string name="available_icons">Kullanılabilir simgeler</string>
+    <string name="application_label">Etiket</string>
+    <string name="category_name_warning">Bu kategori zaten mevcut.</string>
+    <string name="application_label_warning">Etiket en az bir karakter uzunluğunda olmalıdır.</string>
+    <string name="category_warning">Bu, sağlanan adla yeni bir kategori oluşturacaktır.</string>
+
+    <string name="briefing">Brifinginiz</string>
+    <string name="briefing_configurator">Brifing</string>
+    <string name="import_feed">Bir besleme içe aktar</string>
+    <string name="link_feed">İçe Aktar</string>
+    <string name="unknown_feed">Bilinmeyen Besleme</string>
+    <string name="invalid_url">Geçersiz URL</string>
+    <string name="invalid_rss">Besleme değil</string>
+    <string name="rename_feed">Yeniden Adlandır</string>
+    <string name="feed_name">Besleme adı</string>
+    <string name="feed_warning">Ad en az bir karakter uzunluğunda olmalıdır.</string>
+    <string name="link">Besleme bağlantısı</string>
+    <string name="fetching_feed">Getiriliyor</string>
+    <string name="no_connection">İnternet bağlantısı yok</string>
+    <string name="already_subscribed">Bu beslemeye zaten abonesiniz!</string>
+
+    <string name="search_on">Şurada ara:</string>
+    <string name="searching">Aranıyor…</string>
+    <string name="search_hidden_apps">Gizli uygulamaları ara</string>
+    <string name="unauthorized">Kagi sunucuları yetkisiz erişim bildirdi. API anahtarınız geçerli mi?</string>
+    <string name="to_search">Kagi ile aramak için</string>
+    <string name="kagi_dependency">Kovra, arama sonuçlarını sağlamak için Kagi tarafından sağlanan verilere güvenir.</string>
+    <string name="kagi_api_key">Kagi API anahtarı</string>
+    <string name="api_key">API anahtarı</string>
+
+    <string name="done">Bitti</string>
+
+    <string name="clear_sky">Açık</string>
+    <string name="cloudy">Bulutlu</string>
+    <string name="fair">Açık</string>
+    <string name="fog">Sis</string>
+    <string name="heavy_rain">Şiddetli yağmur</string>
+    <string name="heavy_rain_and_thunder">Şiddetli yağmur ve gök gürültüsü</string>
+    <string name="heavy_rain_showers">Şiddetli sağanak yağış</string>
+    <string name="heavy_rain_showers_and_thunder">Şiddetli sağanak yağış ve gök gürültüsü</string>
+    <string name="heavy_sleet">Şiddetli sulu kar</string>
+    <string name="heavy_sleet_and_thunder">Şiddetli sulu kar ve gök gürültüsü</string>
+    <string name="heavy_sleet_showers">Şiddetli sulu kar sağanağı</string>
+    <string name="heavy_sleet_showers_and_thunder">Şiddetli sulu kar sağanağı ve gök gürültüsü</string>
+    <string name="heavy_snow">Yoğun kar yağışı</string>
+    <string name="heavy_snow_and_thunder">Yoğun kar yağışı ve gök gürültüsü</string>
+    <string name="heavy_snow_showers">Yoğun kar sağanağı</string>
+    <string name="heavy_snow_showers_and_thunder">Yoğun kar sağanağı ve gök gürültüsü</string>
+    <string name="light_rain">Hafif yağmur</string>
+    <string name="light_rain_and_thunder">Hafif yağmur ve gök gürültüsü</string>
+    <string name="light_rain_showers">Hafif sağanak yağış</string>
+    <string name="light_rain_showers_and_thunder">Hafif sağanak yağış ve gök gürültüsü</string>
+    <string name="light_sleet">Hafif sulu kar</string>
+    <string name="light_sleet_and_thunder">Hafif sulu kar ve gök gürültüsü</string>
+    <string name="light_sleet_showers">Hafif sulu kar sağanağı</string>
+    <string name="light_snow">Hafif kar yağışı</string>
+    <string name="light_snow_and_thunder">Hafif kar yağışı ve gök gürültüsü</string>
+    <string name="light_snow_showers">Hafif kar sağanağı</string>
+    <string name="light_sleet_showers_and_thunder">Hafif sulu kar sağanağı ve gök gürültüsü</string>
+    <string name="light_snow_showers_and_thunder">Hafif kar sağanağı ve gök gürültüsü</string>
+    <string name="partly_cloudy">Parçalı bulutlu</string>
+    <string name="rain">Yağmur</string>
+    <string name="rain_and_thunder">Yağmur ve gök gürültüsü</string>
+    <string name="rain_showers">Sağanak yağış</string>
+    <string name="rain_showers_and_thunder">Gök gürültülü sağanak yağış</string>
+    <string name="sleet">Sulu kar</string>
+    <string name="sleet_and_thunder">Sulu kar ve gök gürültüsü</string>
+    <string name="sleet_showers">Sulu kar sağanağı</string>
+    <string name="sleet_showers_and_thunder">Sulu kar sağanağı ve gök gürültüsü</string>
+    <string name="snow">Kar</string>
+    <string name="snow_and_thunder">Kar yağışı ve gök gürültüsü</string>
+    <string name="snow_showers">Kar sağanağı</string>
+    <string name="snow_showers_and_thunder">Kar sağanağı ve gök gürültüsü</string>
+    <string name="weather_source">Kaynak: met.no</string>
+
+    <string name="accessibility_service_description">Hizmetin tek amacı, ana ekranda ekran kilitleme hareketini etkinleştirmektir. Herhangi bir veriyi toplamaz veya üçüncü taraflarla paylaşmaz.</string>
+</resources>

@@ -1,0 +1,26 @@
+<!--
+  ~ Copyright (C) 2025 Răzvan Albu
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU General Public License as published by
+  ~ the Free Software Foundation, either version 3 of the License, or
+  ~ (at your option) any later version.
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU General Public License
+  ~ along with this program. If not, see <http://www.gnu.org/licenses/>
+  -->
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24.523525dp"
+    android:viewportWidth="23.38"
+    android:viewportHeight="23.89">
+    <path
+        android:fillColor="?attr/colorTertiary"
+        android:pathData="M11.688,0C14.688,0 15.688,2 16.688,4L22.688,17C24.688,21 21.688,23 21.688,23C21.688,23 19.688,25 15.688,23C13.688,22 12.688,22 11.688,22C10.688,22 9.688,22 7.688,23C3.688,25 1.688,23 1.688,23C1.688,23 -1.313,21 0.688,17L6.688,4C7.688,2 8.688,0 11.688,0" />
+</vector>

@@ -1,0 +1,206 @@
+<resources>
+    <string name="unavailable">Nem érhető el</string>
+    <string name="default_text">Alapértelmezett</string>
+    <string name="about">Infó</string>
+    <string name="remove">Eltávolítás</string>
+    <string name="licenses">Licencek</string>
+    <string name="restart">Újraindítás</string>
+    <string name="drawer">Alkalmazásfiók</string>
+    <string name="search">Keresés</string>
+    <string name="miscellaneous">Egyéb</string>
+    <string name="apps">Alkalmazások</string>
+    <string name="personal">Személyes</string>
+    <string name="managed">Kezelt</string>
+    <string name="something_went_wrong">Valami hiba történt!</string>
+    <string name="refresh">Frissítés</string>
+
+    <string name="home_no_space_warning">Nincs elég hely a kezdőképernyőn az elem hozzáadásához!</string>
+
+    <string name="settings">Kezdőképernyő beállításai</string>
+    <string name="wallpaper">Háttérkép és stílus</string>
+    <string name="rearrange">Rendezés</string>
+
+    <string name="preferences">Beállítások</string>
+    <string name="notification_dots">Értesítési pontok</string>
+    <string name="vibrations">Rezgések</string>
+    <string name="theme">Téma</string>
+    <string name="pages">Oldalkezelő</string>
+    <string name="home">Kezdőképernyő</string>
+    <string name="search_engine">Keresőmotor</string>
+    <string name="search_results">Találatok</string>
+    <string name="kagi_integration">Kagi támogatással</string>
+    <string name="hide_applications">Alkalmazások elrejtése</string>
+    <string name="hide_applications_hint">Kattints az elrejtéshez vagy megjelenítéshez</string>
+    <string name="low_spec">Alacsony teljesítményű mód</string>
+    <string name="low_spec_description">Automatikusan bekapcsol, ha az akkumulátorkímélő aktív.</string>
+    <string name="icons">Ikonok</string>
+    <string name="system_launcher">Rendszerindító hozzárendelése</string>
+    <string name="app_info">Alkalmazásinfó</string>
+
+    <string name="media_player">Médialejátszó</string>
+    <string name="pinned_category">Rögzített kategória</string>
+    <string name="lock_gesture">Dupla koppintás a lezáráshoz</string>
+    <string name="legacy_lock_animation">Hagyományos zárási animáció</string>
+    <string name="imperial_units">Imperiális mértékegységek</string>
+    <string name="weather_forecast">Időjárás előrejelzés</string>
+    <string name="weather_location">Helyszín</string>
+    <string name="location_ip_based">IP-alapú helymeghatározás (hozzávetőleges)</string>
+    <string name="precise_location">Jelenlegi tartózkodási hely (pontos)</string>
+    <string name="search_shortcut">Keresési parancsikon</string>
+    <string name="clock">Óra</string>
+    <string name="background">Háttér</string>
+    <string name="weather">Időjárás</string>
+    <string name="lock">lezárás</string>
+
+    <string name="default_position">Alapértelmezett pozíció</string>
+    <string name="left">Bal</string>
+    <string name="top">Fent</string>
+    <string name="right">Jobb</string>
+    <string name="bottom">Lent</string>
+    <string name="add">Hozzáadás</string>
+
+    <string name="return_button">Vissza</string>
+    <string name="proceed_button">Folytatás</string>
+
+    <string name="read_notifications">Értesítések olvasása</string>
+    <string name="notifications_access">A funkció működéséhez a Kovranak hozzá kell férnie az értesítésekhez.</string>
+
+    <string name="location_reasoning">Engedélyezze a helyhozzáférést a rendszerbeállításokban.</string>
+
+    <string name="use_accessibility">Kisegítő lehetőségek használata</string>
+    <string name="accessibility_notice">A funkció működéséhez a Kovranak hozzá kell férnie a kisegítő szolgáltatásokhoz.</string>
+
+    <string name="dynamic">Dinamikus</string>
+    <string name="monochrome">Monokróm</string>
+    <string name="red">Piros</string>
+    <string name="orange">Narancssárga</string>
+    <string name="yellow">Sárga</string>
+    <string name="lime">Lime</string>
+    <string name="green">Zöld</string>
+    <string name="turquoise">Türkiz</string>
+    <string name="cyan">Cián</string>
+    <string name="blue">Kék</string>
+    <string name="purple">Lila</string>
+    <string name="pink">Rózsaszín</string>
+    <string name="dark">Sötét</string>
+    <string name="force_dark">Sötét mód kényszerítése</string>
+
+    <string name="corner_radius">Sarokkerekítés</string>
+    <string name="regular">Normál</string>
+    <string name="squircle">Lekerekített négyzet</string>
+    <string name="components">összetevő</string>
+    <string name="calculating">Számítás…</string>
+
+    <string name="hidden_apps">Rejtett alkalmazások</string>
+
+    <string name="license">Licenc</string>
+    <string name="main_dependencies">Fő függőségek</string>
+    <string name="all_dependencies">Minden függőség</string>
+
+    <string name="nothing_here_yet">Még nincs itt semmi!</string>
+    <string name="create_a_widget">Widget hozzáadása</string>
+    <string name="configure_widget">Widget beállítása</string>
+    <string name="widgets">Widgetek</string>
+    <string name="widget_one">widget</string>
+    <string name="widget_many">widget</string>
+
+    <string name="unknown_artist">Ismeretlen előadó</string>
+
+    <string name="categories">Kategóriák</string>
+    <string name="unsorted">Rendezetlen</string>
+    <string name="games">Játékok</string>
+    <string name="audio">Zene</string>
+    <string name="video">Szórakozás</string>
+    <string name="images">Fotózás</string>
+    <string name="social">Közösségi</string>
+    <string name="news">Hírek</string>
+    <string name="maps">Navigáció</string>
+    <string name="productivity">Produktivitás</string>
+    <string name="accessibility">Kisegítő lehetőségek</string>
+    <string name="finance">Pénzügy</string>
+    <string name="health">Egészség</string>
+    <string name="personalization">Személyre szabás</string>
+    <string name="sports">Sport</string>
+
+    <string name="uninstall">Eltávolítás</string>
+    <string name="hide">Elrejtés</string>
+    <string name="customize">Testreszabás</string>
+    <string name="category">Kategória</string>
+    <string name="category_name">Kategória neve</string>
+    <string name="available_icons">Elérhető ikonok</string>
+    <string name="application_label">Címke</string>
+    <string name="category_name_warning">Ez a kategória már létezik.</string>
+    <string name="application_label_warning">A címkének legalább egy karakterből kell állnia.</string>
+    <string name="category_warning">Ez egy új kategóriát hoz létre a megadott névvel.</string>
+
+    <string name="briefing">Összefoglaló</string>
+    <string name="briefing_configurator">Összefoglaló</string>
+    <string name="import_feed">Hírfolyam importálása</string>
+    <string name="link_feed">Importálás</string>
+    <string name="unknown_feed">Ismeretlen hírfolyam</string>
+    <string name="invalid_url">Érvénytelen URL</string>
+    <string name="invalid_rss">Nem hírfolyam</string>
+    <string name="rename_feed">Átnevezés</string>
+    <string name="feed_name">Hírfolyam neve</string>
+    <string name="feed_warning">A névnek legalább egy karakterből kell állnia.</string>
+    <string name="link">Hírfolyam link</string>
+    <string name="fetching_feed">Lekérés</string>
+    <string name="no_connection">Nincs internetkapcsolat</string>
+    <string name="already_subscribed">Már feliratkoztál erre a hírfolyamra!</string>
+
+    <string name="search_on">Keresés itt:</string>
+    <string name="searching">Keresés…</string>
+    <string name="search_hidden_apps">Keresés a rejtett alkalmazásokban</string>
+    <string name="unauthorized">A Kagi szerverek jogosulatlan hozzáférést jeleztek. Érvényes az API-kulcsod?</string>
+    <string name="to_search">a Kagi kereséshez</string>
+    <string name="kagi_dependency">A Kovra a Kagi által szolgáltatott adatokra támaszkodik a találatok megjelenítéséhez.</string>
+    <string name="kagi_api_key">Kagi API-kulcs</string>
+    <string name="api_key">API-kulcs</string>
+
+    <string name="done">Kész</string>
+
+    <string name="clear_sky">Tiszta égbolt</string>
+    <string name="cloudy">Felhős</string>
+    <string name="fair">Derült</string>
+    <string name="fog">Köd</string>
+    <string name="heavy_rain">Heves esőzés</string>
+    <string name="heavy_rain_and_thunder">Heves esőzés és villámlás</string>
+    <string name="heavy_rain_showers">Heves záporok</string>
+    <string name="heavy_rain_showers_and_thunder">Heves zivatarok</string>
+    <string name="heavy_sleet">Heves havas eső</string>
+    <string name="heavy_sleet_and_thunder">Heves zivatar havas esővel</string>
+    <string name="heavy_sleet_showers">Heves záporok havas esővel</string>
+    <string name="heavy_sleet_showers_and_thunder">Heves zivatarok havas esővel</string>
+    <string name="heavy_snow">Erős havazás</string>
+    <string name="heavy_snow_and_thunder">Erős havazás és villámlás</string>
+    <string name="heavy_snow_showers">Erős hózáporok</string>
+    <string name="heavy_snow_showers_and_thunder">Erős hózivatarok</string>
+    <string name="light_rain">Gyenge eső</string>
+    <string name="light_rain_and_thunder">Gyenge eső és villámlás</string>
+    <string name="light_rain_showers">Gyenge záporok</string>
+    <string name="light_rain_showers_and_thunder">Gyenge zivatarok</string>
+    <string name="light_sleet">Gyenge havas eső</string>
+    <string name="light_sleet_and_thunder">Gyenge zivatar havas esővel</string>
+    <string name="light_sleet_showers">Gyenge záporok havas esővel</string>
+    <string name="light_snow">Gyenge havazás</string>
+    <string name="light_snow_and_thunder">Gyenge havazás és villámlás</string>
+    <string name="light_snow_showers">Gyenge hózáporok</string>
+    <string name="light_sleet_showers_and_thunder">Gyenge zivatarok havas esővel</string>
+    <string name="light_snow_showers_and_thunder">Gyenge hózivatarok</string>
+    <string name="partly_cloudy">Részben felhős</string>
+    <string name="rain">Eső</string>
+    <string name="rain_and_thunder">Eső és villámlás</string>
+    <string name="rain_showers">Záporok</string>
+    <string name="rain_showers_and_thunder">Zivatarok</string>
+    <string name="sleet">Havas eső</string>
+    <string name="sleet_and_thunder">Zivatar havas esővel</string>
+    <string name="sleet_showers">Záporok havas esővel</string>
+    <string name="sleet_showers_and_thunder">Zivatarok havas esővel</string>
+    <string name="snow">Havazás</string>
+    <string name="snow_and_thunder">Havazás és villámlás</string>
+    <string name="snow_showers">Hózáporok</string>
+    <string name="snow_showers_and_thunder">Hózivatarok</string>
+    <string name="weather_source">Forrás: met.no</string>
+
+    <string name="accessibility_service_description">A szolgáltatás kizárólag a kezdőképernyőn történő képernyőlezáró gesztus lehetővé tételére szolgál. Nem gyűjt és nem oszt meg adatokat harmadik felekkel.</string>
+</resources>

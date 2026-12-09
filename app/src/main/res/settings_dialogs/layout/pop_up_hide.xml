@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (C) 2025 Răzvan Albu
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU General Public License as published by
+  ~ the Free Software Foundation, either version 3 of the License, or
+  ~ (at your option) any later version.
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU General Public License
+  ~ along with this program. If not, see <http://www.gnu.org/licenses/>
+  -->
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:forceDarkAllowed="false">
+
+    <com.kovra.launcher.ui.common.pager.CustomDurationViewPager
+        android:id="@+id/pager"
+        android:layout_width="match_parent"
+        android:layout_height="500dp"
+        android:overScrollMode="never"
+        android:paddingTop="10dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="500dp"
+        android:orientation="vertical">
+
+        <Space
+            android:layout_width="0px"
+            android:layout_height="0px"
+            android:layout_weight="1" />
+
+        <LinearLayout
+            android:id="@+id/tabs_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Avoid pixel gaps -->
+            <com.kovra.launcher.ui.common.FadingEdgeLayout
+                android:id="@+id/contrast_fader"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/pop_up_hide_tabs_fader"
+                android:paddingTop="100dp"
+                android:paddingBottom="10dp"
+                android:translationY="1px"
+                app:edge="left|right"
+                app:size_left="30dp"
+                app:size_right="30dp">
+
+                <com.kovra.launcher.ui.common.tabs.CenterTabLayout
+                    android:id="@+id/tabs"
+                    android:layout_width="match_parent"
+                    android:layout_height="44sp"
+                    android:clipToPadding="false"
+                    app:stl_clickable="false"
+                    app:stl_defaultTabBackground="@android:color/transparent"
+                    app:stl_defaultTabTextAllCaps="false"
+                    app:stl_defaultTabTextHorizontalPadding="14dp"
+                    app:stl_defaultTabTextMinWidth="20dp"
+                    app:stl_defaultTabTextSize="17sp"
+                    app:stl_distributeEvenly="false"
+                    app:stl_dividerThickness="0dp"
+                    app:stl_drawDecorationAfterTab="false"
+                    app:stl_indicatorAlwaysInCenter="true"
+                    app:stl_indicatorColor="?attr/colorPrimaryContainer"
+                    app:stl_indicatorCornerRadius="24dp"
+                    app:stl_indicatorGravity="center"
+                    app:stl_indicatorInFront="false"
+                    app:stl_indicatorInterpolation="linear"
+                    app:stl_indicatorThickness="44sp"
+                    app:stl_indicatorWidth="auto"
+                    app:stl_indicatorWithoutPadding="false"
+                    app:stl_overlineThickness="0dp"
+                    app:stl_titleOffset="0dp"
+                    app:stl_underlineThickness="0dp" />
+
+            </com.kovra.launcher.ui.common.FadingEdgeLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/colorSurfaceContainer"
+                android:gravity="center"
+                android:paddingLeft="30dp"
+                android:paddingTop="10dp"
+                android:paddingRight="30dp"
+                android:paddingBottom="10dp">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_click" />
+
+                <Space
+                    android:layout_width="10dp"
+                    android:layout_height="0px" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:breakStrategy="balanced"
+                    android:ellipsize="end"
+                    android:fontFamily="@font/dm_sans_regular"
+                    android:gravity="center_horizontal"
+                    android:maxLines="1"
+                    android:text="@string/hide_applications_hint"
+                    android:textColor="?attr/colorOnSurface"
+                    android:textSize="16sp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</RelativeLayout>
