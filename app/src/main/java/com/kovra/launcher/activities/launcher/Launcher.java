@@ -63,6 +63,32 @@ import com.kovra.launcher.ui.utils.animation.WallpaperAnimator;
 import com.kovra.launcher.utils.Utils;
 
 public class Launcher extends ThemedActivity {
+    private boolean askedDefaultHome = false;
+
+    // Asks Android to make this app the default home app (once per start, only if it isn't already)
+    private void requestDefaultHomeIfNeeded() {
+        if (askedDefaultHome) {
+            return;
+        }
+
+        askedDefaultHome = true;
+
+        try {
+            android.app.role.RoleManager roleManager = getSystemService(android.app.role.RoleManager.class);
+
+            if (roleManager != null &&
+                    roleManager.isRoleAvailable(android.app.role.RoleManager.ROLE_HOME) &&
+                    !roleManager.isRoleHeld(android.app.role.RoleManager.ROLE_HOME)) {
+                startActivityForResult(roleManager.createRequestRoleIntent(
+                        android.app.role.RoleManager.ROLE_HOME), 7311);
+            }
+        } catch (Exception exception) {
+            try {
+                startActivity(new Intent(android.provider.Settings.ACTION_HOME_SETTINGS));
+            } catch (Exception ignored) {
+            }
+        }
+    }
     public static final String INTENT_KILL_TASK_ID_EXTRA = "com.kovra.launcher.INTENT_KILL_TASK_ID_EXTRA";
     public static final String ACTION_KILL_TASK = "com.kovra.launcher.ACTION_KILL_TASK";
 
@@ -405,6 +431,8 @@ public class Launcher extends ThemedActivity {
                 .setInterpolator(new DecelerateInterpolator(2));
 
         super.onResume();
+
+        requestDefaultHomeIfNeeded();
     }
 
     @Override
